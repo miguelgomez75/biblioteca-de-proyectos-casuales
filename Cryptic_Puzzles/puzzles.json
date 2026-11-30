@@ -9633,6 +9633,237 @@
     }
   },
   {
+    "clue": "Assessed traffic light around a junction (5)",
+    "answer": "RATED",
+    "fodder": [
+      "traffic light",
+      "a",
+      "junction"
+    ],
+    "indicator": [
+      "around"
+    ],
+    "definition": [
+      "Assessed"
+    ],
+    "explanation": "(traffic light) R__ED <- A + T (junction)",
+    "name": ">1 POV: Driving lessons",
+    "category": "September 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|05|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Funny joint doctor (7)",
+    "answer": "COMEDIC",
+    "fodder": [
+      "joint",
+      "doctor"
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "Funny"
+    ],
+    "explanation": "(joint) CO + MEDIC (doctor)",
+    "name": ">2 Hahah that was... AHHH",
+    "category": "September 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|05|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Not even warmongers ceded borders of territory for pardon (7)",
+    "answer": "AMNESTY",
+    "fodder": [
+      "warmongers",
+      "territory"
+    ],
+    "indicator": [
+      "Not even",
+      "ceded",
+      "borders of"
+    ],
+    "definition": [
+      "pardon"
+    ],
+    "explanation": "wArMoNgErS + TerritorY",
+    "name": ">3 Welcome to Arstozka",
+    "category": "September 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|05|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Spike protein reduced by 4/7 nanogram (5)",
+    "answer": "PRONG",
+    "fodder": [
+      "protein",
+      "nanogram"
+    ],
+    "indicator": [
+      "reduced by 4/7"
+    ],
+    "definition": [
+      "Spike"
+    ],
+    "explanation": "PROtein + NG (nanogram)",
+    "name": ">4 Drug the Drink and Divide the Drawing",
+    "category": "September 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|05|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Ceaseless romantic frustration for crush (3, 4)",
+    "answer": "RAM INTO",
+    "fodder": [
+      "romantic"
+    ],
+    "indicator": [
+      "Ceaseless",
+      "frustration"
+    ],
+    "definition": [
+      "crush"
+    ],
+    "explanation": "anagram of ROMANTIc",
+    "name": "v1 Obsession prequel",
+    "category": "September 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|05|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Bit amphibian’s ball off (3)",
+    "answer": "TAD",
+    "fodder": [
+      "amphibian",
+      "ball"
+    ],
+    "indicator": [
+      "off"
+    ],
+    "definition": [
+      "Bit"
+    ],
+    "explanation": "(amphibian) ToAD",
+    "name": "v2 What are you? A witch?",
+    "category": "September 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|05|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Do-it yourself plastering walls of course unsafe (5)",
+    "answer": "DICEY",
+    "fodder": [
+      "Do-it yourself",
+      "course"
+    ],
+    "indicator": [
+      "plastering",
+      "walls of"
+    ],
+    "definition": [
+      "unsafe"
+    ],
+    "explanation": "(do-it yourself) DI__Y <- CoursE",
+    "name": "v3 Follow the tutorial",
+    "category": "September 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|05|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Hold on tight for lightspeed - initiating launch with alien map (5)",
+    "answer": "CLAMP",
+    "fodder": [
+      "lightspeed",
+      "launch",
+      "map"
+    ],
+    "indicator": [
+      "initiating",
+      "alien"
+    ],
+    "definition": [
+      "Hold on tight"
+    ],
+    "explanation": "(lightspeed) C + Launch + AMP (anagram of map)",
+    "name": "v4 Star wars pilot scene",
+    "category": "September 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|05|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Facial soap on precious metal sink (3)",
+    "answer": "SAG",
+    "fodder": [
+      "soap",
+      "precious metal"
+    ],
+    "indicator": [
+      "Facial"
+    ],
+    "definition": [
+      "sink"
+    ],
+    "explanation": "Soap + AG (silver (precious metal))",
+    "name": "v5 Waste of Soap",
+    "category": "September 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|05|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
