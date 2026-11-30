@@ -9407,6 +9407,232 @@
     }
   },
   {
+    "clue": "Where pony sleeps and ram bleats (6)",
+    "answer": "STABLE",
+    "fodder": [
+      "bleats"
+    ],
+    "indicator": [
+      "ram"
+    ],
+    "definition": [
+      "Where pony sleeps"
+    ],
+    "explanation": "anagram of bleats",
+    "name": ">1 Farm tales",
+    "category": "August 29",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "aug|29|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Passenger comforts newlywed after 3-down lost ring (7)",
+    "answer": "LEGROOM",
+    "fodder": [
+      "newlywed",
+      "3-down",
+      "ring"
+    ],
+    "indicator": [
+      "after",
+      "lost"
+    ],
+    "definition": [
+      "Passenger comforts"
+    ],
+    "explanation": "(3-down) LEo + GROOM (newlywed)",
+    "name": ">2 Airline comodities (yes, they exist)",
+    "category": "August 29",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "aug|29|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Items that Pierce, Caroline, Ed, Leslie smuggled (7)",
+    "answer": "NEEDLES",
+    "fodder": [
+      "Caroline, Ed, Leslie"
+    ],
+    "indicator": [
+      "smuggled"
+    ],
+    "definition": [
+      "Items that Pierce"
+    ],
+    "explanation": "caroliNE, ED, LESlie",
+    "name": ">3 Triple theft",
+    "category": "August 29",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "aug|29|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Advanced after beating top side (7)",
+    "answer": "POSITED",
+    "fodder": [
+      "top side"
+    ],
+    "indicator": [
+      "beating"
+    ],
+    "definition": [
+      "Advanced"
+    ],
+    "explanation": "anagram of top side",
+    "name": ">4 Surpassing the top",
+    "category": "August 29",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "aug|29|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Restlessly slept in front of psychopath? (6, 1)",
+    "answer": "SILENT P",
+    "fodder": [
+      "slept in"
+    ],
+    "indicator": [
+      "Restlessly"
+    ],
+    "definition": [
+      "front of psychopath"
+    ],
+    "explanation": "anagram of SLEPT IN",
+    "name": "v1 Suicidal much?",
+    "category": "August 29",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "aug|29|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Leading lady’s interrupting infuriates casting experts (7)",
+    "answer": "ANGLERS",
+    "fodder": [
+      "lady",
+      "infuriates"
+    ],
+    "indicator": [
+      "Leading",
+      "interrupting"
+    ],
+    "definition": [
+      "casting experts"
+    ],
+    "explanation": "(infuriates) ANG_ERS <- Lady",
+    "name": "v2 Those damn actors!",
+    "category": "August 29",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "aug|29|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Sequels of blockbusters featured movie stars? (3)",
+    "answer": "LEO",
+    "fodder": [
+      "blockbusters featured movie"
+    ],
+    "indicator": [
+      "Sequels of"
+    ],
+    "definition": [
+      "stars"
+    ],
+    "explanation": "bLockbusters fEatured mOvie",
+    "name": "v3 Recurring Casting",
+    "category": "August 29",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "aug|29|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Toil selflessly, overturning fate (3)",
+    "answer": "LOT",
+    "fodder": [
+      "Toil"
+    ],
+    "indicator": [
+      "selflessly",
+      "overturning"
+    ],
+    "definition": [
+      "fate"
+    ],
+    "explanation": "reversed TOiL",
+    "name": "v4 RPG common occurance",
+    "category": "August 29",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "aug|29|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Delighted mother turned latest venture into American dollars (6)",
+    "answer": "AMUSED",
+    "fodder": [
+      "mother",
+      "venture",
+      "American dollars"
+    ],
+    "indicator": [
+      "turned",
+      "latest",
+      "into"
+    ],
+    "definition": [
+      "Delighted"
+    ],
+    "explanation": "(mother) reversed MA + ventureE -> US_D (american dollars)",
+    "name": "v5 Used mom's wallet to buy crypto? Lucky this once",
+    "category": "August 29",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "aug|29|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
