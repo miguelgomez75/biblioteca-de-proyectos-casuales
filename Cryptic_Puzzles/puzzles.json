@@ -27258,5 +27258,139 @@
     "name": "27-As you should, don't eat expired food",
     "category": "November",
     "group": "Dailys 2026"
+  },
+  {
+    "clue": "Untenable, outnumbered, powerless (6)",
+    "answer": "UNABLE",
+    "fodder": [
+      "Untenable"
+    ],
+    "indicator": [
+      "outnumbered"
+    ],
+    "definition": [
+      "powerless"
+    ],
+    "explanation": "UNtenABLE",
+    "name": "28-A dead end",
+    "category": "November",
+    "group": "Dailys 2026",
+    "grid": {
+      "id": "nov|28|2026-bonus",
+      "main": true,
+      "r": 4,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Abbreviated characters representing original names, yielding mnemonic! (7)",
+    "answer": "ACRONYM",
+    "fodder": [
+      "Abbreviated characters representing original names, yielding mnemonic"
+    ],
+    "indicator": [
+      "Abbreviated characters representing original names, yielding mnemonic"
+    ],
+    "definition": [
+      "Abbreviated characters representing original names, yielding mnemonic"
+    ],
+    "explanation": "Abbreviated Characters Representing Original Names, Yielding Mnemonic",
+    "name": "28-X1 A.K.A an alias",
+    "category": "November 28",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "nov|28|2026-bonus",
+      "main": false,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Sex object dejectedly returned to storage? (5)",
+    "answer": "BOXES",
+    "fodder": [
+      "Sex object"
+    ],
+    "indicator": [
+      "dejectedly",
+      "returned"
+    ],
+    "definition": [
+      "to storage"
+    ],
+    "explanation": "reversed SEX OBject",
+    "name": "28-X2 Sex Shop Storage",
+    "category": "November 28",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "nov|28|2026-bonus",
+      "main": false,
+      "r": 4,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Do followers joining Twitter now change their tune? (5)",
+    "answer": "REMIX",
+    "fodder": [
+      "Do followers",
+      "Twitter now"
+    ],
+    "indicator": [
+      "joining"
+    ],
+    "definition": [
+      "change their tune"
+    ],
+    "explanation": "(do followers) REMI + X (twitter now)",
+    "name": "28-X3",
+    "category": "November 28",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "nov|28|2026-bonus",
+      "main": false,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Complain about Facebook’s company: “It makes your personal info public!” (4, 3)",
+    "answer": "NAME TAG",
+    "fodder": [
+      "Complain",
+      "Facebook’s company"
+    ],
+    "indicator": [
+      "about"
+    ],
+    "definition": [
+      "It makes your personal info public"
+    ],
+    "explanation": "(complain) NA____G <- META (facebook company)",
+    "name": "29-Zuckenbergater",
+    "category": "November",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Candle burnt at both ends - worked into the ground (4)",
+    "answer": "LAND",
+    "fodder": [
+      "Candle"
+    ],
+    "indicator": [
+      "burnt at both ends",
+      "worked into"
+    ],
+    "definition": [
+      "the ground"
+    ],
+    "explanation": "anagram of cANDLe",
+    "name": "30-Limited light source",
+    "category": "November",
+    "group": "Dailys 2026"
   }
 ]
