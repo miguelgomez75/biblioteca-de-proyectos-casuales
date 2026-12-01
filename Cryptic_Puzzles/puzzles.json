@@ -10075,6 +10075,215 @@
     }
   },
   {
+    "clue": "Erect, any way you look at it (3, 2)",
+    "answer": "PUT UP",
+    "fodder": [
+      ""
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "Erect",
+      "any way you look at it"
+    ],
+    "explanation": "Double definition",
+    "name": ">1 Word it better anyways",
+    "category": "September 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|19|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Artificial heart taken from Maine to Hoover Dam westbound (3, 4)",
+    "answer": "MAN MADE",
+    "fodder": [
+      "Maine",
+      "Dam"
+    ],
+    "indicator": [
+      "heart taken from",
+      "to Hoover",
+      "westbound"
+    ],
+    "definition": [
+      "Artificial"
+    ],
+    "explanation": "MAiN___E <- MAD (dam reversed)",
+    "name": ">2 Surgeon job",
+    "category": "September 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|19|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Down the track, a locomotive’s heading… sideways? (7)",
+    "answer": "LATERAL",
+    "fodder": [
+      "Down the track",
+      "a",
+      "locomotive"
+    ],
+    "indicator": [
+      "heading"
+    ],
+    "definition": [
+      "sideways"
+    ],
+    "explanation": "(down the track) LATER + A + Locomotive",
+    "name": ">3 Trainaccident",
+    "category": "September 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|19|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Women banned pole-dancing catcall (4)",
+    "answer": "MEOW",
+    "fodder": [
+      "Women",
+      "pole"
+    ],
+    "indicator": [
+      "banned",
+      "dancing"
+    ],
+    "definition": [
+      "catcall"
+    ],
+    "explanation": "anagram of WOMEn",
+    "name": ">4 Feminist ruin work environment (softened to the max)",
+    "category": "September 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|19|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 3,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Spot prime minister curled up in heap (6)",
+    "answer": "PIMPLE",
+    "fodder": [
+      "prime minister",
+      "heap"
+    ],
+    "indicator": [
+      "curled up",
+      "in"
+    ],
+    "definition": [
+      "Spot"
+    ],
+    "explanation": "(heap) PI__LE <- MP (reversed pm (prime minister))",
+    "name": "v1 Immature politician",
+    "category": "September 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|19|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Principle of breaking even in investments (5)",
+    "answer": "TENET",
+    "fodder": [
+      "investments"
+    ],
+    "indicator": [
+      "breaking",
+      "even in"
+    ],
+    "definition": [
+      "Principle"
+    ],
+    "explanation": "anagram of iNvEsTmEnT",
+    "name": "v2 Cryptobro's advice",
+    "category": "September 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|19|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Plain rice left cold after Papa air fried (7)",
+    "answer": "PRAIRIE",
+    "fodder": [
+      "rice",
+      "cold",
+      "Papa",
+      "air"
+    ],
+    "indicator": [
+      "left",
+      "after",
+      "fried"
+    ],
+    "definition": [
+      "Plain"
+    ],
+    "explanation": "(papa) P + RAI (anagram of air) + RIcE",
+    "name": "v3 Papa's recipe",
+    "category": "September 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|19|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Medieval solvers allow beheading chicken (6)",
+    "answer": "YELLOW",
+    "fodder": [
+      "Medieval solvers",
+      "allow"
+    ],
+    "indicator": [
+      "beheading"
+    ],
+    "definition": [
+      "chicken"
+    ],
+    "explanation": "((medieval) unused form of you (solvers)) YE + aLLOW",
+    "name": "v4 Inquisition's enforcement",
+    "category": "September 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|19|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
