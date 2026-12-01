@@ -9864,6 +9864,217 @@
     }
   },
   {
+    "clue": "Breakout space moved behind back of office (6)",
+    "answer": "ESCAPE",
+    "fodder": [
+      "space",
+      "office"
+    ],
+    "indicator": [
+      "moved",
+      "behind",
+      "back of"
+    ],
+    "definition": [
+      "Breakout"
+    ],
+    "explanation": "officE + SCAPE (anagram of space)",
+    "name": ">1 Spaced break",
+    "category": "September 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|12|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Opening marriage after fourth anniversary - couple compromise (6)",
+    "answer": "IMPAIR",
+    "fodder": [
+      "marriage",
+      "anniversary",
+      "couple"
+    ],
+    "indicator": [
+      "Opening",
+      "after",
+      "fourth"
+    ],
+    "definition": [
+      "compromise"
+    ],
+    "explanation": "annIversary + Marriage + PAIR (couple)",
+    "name": ">2 There won't be a marriage before the fifth",
+    "category": "September 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|12|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Notorious band sent around some sample tracks (6)",
+    "answer": "CARTEL",
+    "fodder": [
+      "sample tracks"
+    ],
+    "indicator": [
+      "sent around",
+      "some"
+    ],
+    "definition": [
+      "Notorious band"
+    ],
+    "explanation": "skCART ELpmas (reversed sample tracks)",
+    "name": ">3 Musical release",
+    "category": "September 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|12|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Catch partner scratching butt in the mirror (6)",
+    "answer": "ENTRAP",
+    "fodder": [
+      "partner"
+    ],
+    "indicator": [
+      "scratching butt",
+      "in the mirror"
+    ],
+    "definition": [
+      "Catch"
+    ],
+    "explanation": "reversed PARTNEr",
+    "name": ">4 As if it was a crime",
+    "category": "September 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|12|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Olive bagel dropped and turned bad (4)",
+    "answer": "EVIL",
+    "fodder": [
+      "Olive",
+      "bagel"
+    ],
+    "indicator": [
+      "dropped",
+      "turned"
+    ],
+    "definition": [
+      "bad"
+    ],
+    "explanation": "reversed oLIVE",
+    "name": "v1 Food Waste = Criminal offensive",
+    "category": "September 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|12|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Officer kicked her out of cheap train (7)",
+    "answer": "CAPTAIN",
+    "fodder": [
+      "her",
+      "cheap train"
+    ],
+    "indicator": [
+      "kicked",
+      "out of"
+    ],
+    "definition": [
+      "Officer"
+    ],
+    "explanation": "CheAP TrAIN",
+    "name": "v2 No ticket no stay",
+    "category": "September 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|12|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Spot unclothed woman ignoring winter advice (7)",
+    "answer": "POINTER",
+    "fodder": [
+      "Spot",
+      "woman",
+      "winter"
+    ],
+    "indicator": [
+      "unclothed",
+      "ignoring"
+    ],
+    "definition": [
+      "advice"
+    ],
+    "explanation": "sPOt + wINTER",
+    "name": "v3 Badly timed nudist",
+    "category": "September 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|12|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Error page follows last three emails bouncing (4)",
+    "answer": "SLIP",
+    "fodder": [
+      "page",
+      "emails"
+    ],
+    "indicator": [
+      "follows",
+      "last three",
+      "bouncing"
+    ],
+    "definition": [
+      "Error"
+    ],
+    "explanation": "(reversed emails) SLIame + P (page)",
+    "name": "v4 Deprecated link i guess",
+    "category": "September 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|12|2025-mini",
+      "main": true,
+      "r": 3,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
@@ -27848,6 +28059,26 @@
     "explanation": "anagram of cANDLe",
     "name": "30-Limited light source",
     "category": "November",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Baggage handler from airport terminal heist stealing notorious, big artwork? (9)",
+    "answer": "THERAPIST",
+    "fodder": [
+      "airport",
+      "heist",
+      "notorious, big artwork"
+    ],
+    "indicator": [
+      "terminal",
+      "stealing"
+    ],
+    "definition": [
+      "Baggage handler"
+    ],
+    "explanation": "airporT + HE___IST <- RAP (notorious, big artwork)",
+    "name": "01-Robbery of the airlines",
+    "category": "December",
     "group": "Dailys 2026"
   }
 ]
