@@ -10284,6 +10284,238 @@
     }
   },
   {
+    "clue": "Joe facing fraud charge after cleaning out casino (6)",
+    "answer": "COFFEE",
+    "fodder": [
+      "fraud",
+      "charge",
+      "casino"
+    ],
+    "indicator": [
+      "facing",
+      "after",
+      "cleaning out"
+    ],
+    "definition": [
+      "Joe"
+    ],
+    "explanation": "CasinO + Fraud + FEE (charge)",
+    "name": ">1 Judged Joe",
+    "category": "September 26",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|26|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Fairytale quintet escaped mirror of evil (3)",
+    "answer": "LIE",
+    "fodder": [
+      "quintet",
+      "evil"
+    ],
+    "indicator": [
+      "escaped",
+      "mirror of"
+    ],
+    "definition": [
+      "Fairytale"
+    ],
+    "explanation": "reversed EvIL",
+    "name": ">2 Shrek 6.7",
+    "category": "September 26",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|26|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Clue writer dropped clue content for Summer’s update to 1-across? (3)",
+    "answer": "ICE",
+    "fodder": [
+      "Clue writer",
+      "clue"
+    ],
+    "indicator": [
+      "dropped",
+      "content"
+    ],
+    "definition": [
+      "Summer’s update to 1-across"
+    ],
+    "explanation": "(clue writer) I + CluE",
+    "name": ">3 Hah, well played",
+    "category": "September 26",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|26|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Share video nonetheless after internal edit (6)",
+    "answer": "DIVIDE",
+    "fodder": [
+      "video",
+      "edit"
+    ],
+    "indicator": [
+      "nonetheless",
+      "after",
+      "internal"
+    ],
+    "definition": [
+      "Share"
+    ],
+    "explanation": "eDIt + VIDEo",
+    "name": ">4 Sony vegas results",
+    "category": "September 26",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|26|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Sounds oka_!? (3, 3)",
+    "answer": "WHY NOT",
+    "fodder": [
+      ""
+    ],
+    "indicator": [
+      "oka_"
+    ],
+    "definition": [
+      "Sounds oka_"
+    ],
+    "explanation": "the y (WHY) is NOT there",
+    "name": ">5 Okay'nt",
+    "category": "September 26",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|26|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Tranquil sea noise and canopy of palm leaves (4)",
+    "answer": "CALM",
+    "fodder": [
+      "sea",
+      "palm"
+    ],
+    "indicator": [
+      "noise",
+      "canopy of",
+      "leaves"
+    ],
+    "definition": [
+      "Tranquil"
+    ],
+    "explanation": "sea ≈ C + pALM",
+    "name": "v1 ASMR beach day",
+    "category": "September 26",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|26|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Belgian upset himself (7)",
+    "answer": "FLEMISH",
+    "fodder": [
+      "himself"
+    ],
+    "indicator": [
+      "upset"
+    ],
+    "definition": [
+      "Belgian"
+    ],
+    "explanation": "anagram of HIMSELF",
+    "name": "v2 Belgian masoquist",
+    "category": "September 26",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|26|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Diet aggravated Fiona’s flaking skin issue (7)",
+    "answer": "EDITION",
+    "fodder": [
+      "Diet",
+      "Fiona"
+    ],
+    "indicator": [
+      "aggravated",
+      "flaking skin"
+    ],
+    "definition": [
+      "issue"
+    ],
+    "explanation": "(anagram of diet) EDIT + fIONa",
+    "name": "v3 Shrek's shenanigans",
+    "category": "September 26",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|26|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Policemen tried to imprison Band (6)",
+    "answer": "CEMENT",
+    "fodder": [
+      "Policemen tried"
+    ],
+    "indicator": [
+      "to imprison"
+    ],
+    "definition": [
+      "Band"
+    ],
+    "explanation": "poliCEMEN Tried",
+    "name": "v4 Failed cat and mouse",
+    "category": "September 26",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "sep|26|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
