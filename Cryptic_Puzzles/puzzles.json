@@ -28289,5 +28289,104 @@
     "name": "01-Robbery of the airlines",
     "category": "December",
     "group": "Dailys 2026"
+  },
+  {
+    "clue": "Old wrestler, needing eyeglasses, reluctantly faces titleholder (5)",
+    "answer": "OWNER",
+    "fodder": [
+      "Old wrestler, needing eyeglasses, reluctantly"
+    ],
+    "indicator": [
+      "faces"
+    ],
+    "definition": [
+      "titleholder"
+    ],
+    "explanation": "Old Wrestler, Needing Eyeglasses, Reluctantly",
+    "name": "02-Bully becomes four eyes",
+    "category": "December",
+    "group": "Dailys 2026",
+    "grid": {
+      "id": "dec|02|2026-bonus",
+      "main": true,
+      "r": 2,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "“Umm, pro tip…” carelessly said without prior thought (9)",
+    "answer": "IMPROMPTU",
+    "fodder": [
+      "Umm, pro tip"
+    ],
+    "indicator": [
+      "carelessly"
+    ],
+    "definition": [
+      "said without prior thought"
+    ],
+    "explanation": "anagram of UMM, PRO TIP",
+    "name": "02-X1 🤓",
+    "category": "December 2",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|02|2026-bonus",
+      "main": false,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "“Stay!” shouted dog walkers? (4)",
+    "answer": "PAWS",
+    "fodder": [
+      "Stay"
+    ],
+    "indicator": [
+      "shouted"
+    ],
+    "definition": [
+      "dog walkers"
+    ],
+    "explanation": "(stay) PAUSE ≈ PAWS",
+    "name": "02-X2 Dawg sitting",
+    "category": "December 2",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|02|2026-bonus",
+      "main": false,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Truckloads of milk products recalled after first sign of microplastics (6)",
+    "answer": "MYRIAD",
+    "fodder": [
+      "milk products",
+      "microplastics"
+    ],
+    "indicator": [
+      "recalled",
+      "after",
+      "first sign of"
+    ],
+    "definition": [
+      "Truckloads"
+    ],
+    "explanation": "Microplastics + DAIRY reversed",
+    "name": "02-X3 Ecological Waste",
+    "category": "December 2",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|02|2026-bonus",
+      "main": false,
+      "r": 0,
+      "c": 5,
+      "dir": "down"
+    }
   }
 ]
