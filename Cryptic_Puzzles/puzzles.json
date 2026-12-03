@@ -28620,5 +28620,23 @@
       "c": 5,
       "dir": "down"
     }
+  },
+  {
+    "clue": "Unexpectedly, there's only the red, orange, yellow, green, indigo and violet left? (3, 2, 3, 4)",
+    "answer": "OUT OF THE BLUE",
+    "fodder": [
+      ""
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "Unexpectedly",
+      "there's only the red, orange, yellow, green, indigo and violet left"
+    ],
+    "explanation": "Double definition (the second definition means that of all the 7 rainbow colors you're OUT OF THE BLUE)",
+    "name": "03-Unprepared painter",
+    "category": "December",
+    "group": "Dailys 2026"
   }
 ]
