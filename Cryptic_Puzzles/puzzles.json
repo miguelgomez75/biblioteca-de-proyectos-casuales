@@ -10516,6 +10516,283 @@
     }
   },
   {
+    "clue": "Secondary school arranges tour to play area (5)",
+    "answer": "COURT",
+    "fodder": [
+      "school",
+      "tour"
+    ],
+    "indicator": [
+      "Secondary",
+      "arranges"
+    ],
+    "definition": [
+      "play area"
+    ],
+    "explanation": "sChool + OURT (anagram of tour)",
+    "name": ">1 ROADTRIP! :D",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Principals to rule out exams for preschoolers? (3)",
+    "answer": "ROE",
+    "fodder": [
+      "rule out exams"
+    ],
+    "indicator": [
+      "Principals to"
+    ],
+    "definition": [
+      "preschoolers"
+    ],
+    "explanation": "Rule Out Exams",
+    "name": ">2 F you principals",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Medium strength coffee’s potent ingredient? (1, 1, 1)",
+    "answer": "E S P",
+    "fodder": [
+      "coffee’s potent"
+    ],
+    "indicator": [
+      "ingredient"
+    ],
+    "definition": [
+      "Medium strength"
+    ],
+    "explanation": "coffeE'S Potent",
+    "name": ">3 A catalyst",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Say, why are you avoiding a syrup? It’s full of toxins! (3)",
+    "answer": "ASP",
+    "fodder": [
+      "why are you",
+      "a syrup"
+    ],
+    "indicator": [
+      "Say",
+      "avoiding"
+    ],
+    "definition": [
+      "It’s full of toxins"
+    ],
+    "explanation": "A SyruP",
+    "name": ">4 Fair enough",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 3,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Fitting carpet, trimming uneven bits (3)",
+    "answer": "APT",
+    "fodder": [
+      "carpet"
+    ],
+    "indicator": [
+      "trimming",
+      "uneven bits"
+    ],
+    "definition": [
+      "Fitting"
+    ],
+    "explanation": "cArPeT",
+    "name": ">5 Big carpet no fit living room",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Battery-caged chick finally nicknamed (1, 1, 1)",
+    "answer": "A K A",
+    "fodder": [
+      "Battery",
+      "chick"
+    ],
+    "indicator": [
+      "caged",
+      "finally"
+    ],
+    "definition": [
+      "nicknamed"
+    ],
+    "explanation": "(battery) A_A <- chicK",
+    "name": ">6 Victim renaming",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Inappropriate time for physics during recess (3, 2)",
+    "answer": "NOT OK",
+    "fodder": [
+      "time for physics",
+      "recess"
+    ],
+    "indicator": [
+      "during"
+    ],
+    "definition": [
+      "Inappropriate"
+    ],
+    "explanation": "(recess) NO_OK <- T (time for physics)",
+    "name": ">7 That's so uncool brah",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Crop circle’s outside and not fake (6)",
+    "answer": "CEREAL",
+    "fodder": [
+      "circle",
+      "not fake"
+    ],
+    "indicator": [
+      "outside"
+    ],
+    "definition": [
+      "Crop"
+    ],
+    "explanation": "CirclE + REAL (not fake)",
+    "name": "v1 OVNI's message",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "You heard groom might be still on the table (7)",
+    "answer": "UNEATEN",
+    "fodder": [
+      "You",
+      "groom"
+    ],
+    "indicator": [
+      "heard"
+    ],
+    "definition": [
+      "still on the table"
+    ],
+    "explanation": "(you≈) U + NEATEN (groom)",
+    "name": "v2 Abandoned compromise",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "One repeatedly avoided hepatitis treatment, until now (3, 4)",
+    "answer": "THE PAST",
+    "fodder": [
+      "One",
+      "hepatitis"
+    ],
+    "indicator": [
+      "repeatedly avoided",
+      "treatment"
+    ],
+    "definition": [
+      "until now"
+    ],
+    "explanation": "anagram of HEPATiTiS",
+    "name": "v3 The illness caught up to you",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Partnership’s ending over offensive joke (5)",
+    "answer": "PRANK",
+    "fodder": [
+      "Partnership",
+      "offensive"
+    ],
+    "indicator": [
+      "ending"
+    ],
+    "definition": [
+      "joke"
+    ],
+    "explanation": "partnershiP + RANK (offensive)",
+    "name": "v4 Mature, will you?",
+    "category": "October 3",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|03|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
@@ -28636,6 +28913,25 @@
     ],
     "explanation": "Double definition (the second definition means that of all the 7 rainbow colors you're OUT OF THE BLUE)",
     "name": "03-Unprepared painter",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Unflustered nurses rearranged ICU for 20 on the table? (7)",
+    "answer": "CALCIUM",
+    "fodder": [
+      "Unflustered",
+      "ICU"
+    ],
+    "indicator": [
+      "nurses",
+      "rearranged"
+    ],
+    "definition": [
+      "20 on the table"
+    ],
+    "explanation": "(unflustered) CAL___M <- CIU (anagram of icu)",
+    "name": "04-Hospital's rush hour",
     "category": "December",
     "group": "Dailys 2026"
   }
