@@ -10999,6 +10999,232 @@
     }
   },
   {
+    "clue": "TERPIBLF ACTOP forgot some!? (5)",
+    "answer": "LINES",
+    "fodder": [
+      ""
+    ],
+    "indicator": [
+      "TERPIBLF ACTOP"
+    ],
+    "definition": [
+      "TERPIBLF ACTOP forgot some"
+    ],
+    "explanation": "The idea is that the letters are missing some lines to complete the word TERRIBLE ACTOR (like the lowest horizontal line that diferentiates the letters E and F)",
+    "name": ">1 Writting vaguely",
+    "category": "October 17",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|17|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Hold ballpoints? (3)",
+    "answer": "OWN",
+    "fodder": [
+      "ball",
+      "points"
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "Hold"
+    ],
+    "explanation": "(ball) O + WN (north and west (cardinal points))",
+    "name": ">2 Ballhold",
+    "category": "October 17",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|17|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Bishop, a likely piece for mate (3)",
+    "answer": "PAL",
+    "fodder": [
+      "Bishop, a likely"
+    ],
+    "indicator": [
+      "piece"
+    ],
+    "definition": [
+      "mate"
+    ],
+    "explanation": "bishoP, A Likely",
+    "name": ">3 Horsey carrying chess match",
+    "category": "October 17",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|17|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Ewe baaing in amidst ploughed field (7)",
+    "answer": "STADIUM",
+    "fodder": [
+      "Ewe",
+      "amidst"
+    ],
+    "indicator": [
+      "baaing",
+      "in",
+      "ploughed"
+    ],
+    "definition": [
+      "field"
+    ],
+    "explanation": "(anagram of amidst) STADI_M <- U (≈ewe)",
+    "name": ">4 Farm tales",
+    "category": "October 17",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|17|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Push elevator button in birthday suit (5)",
+    "answer": "NUDGE",
+    "fodder": [
+      "elevator button",
+      "birthday suit"
+    ],
+    "indicator": [
+      "in"
+    ],
+    "definition": [
+      "Push"
+    ],
+    "explanation": "((elevator button) ground floor) G -> NUD_E (birthday suit)",
+    "name": ">5 Exhibicionist at the lift",
+    "category": "October 17",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|17|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Sunlight reflected in earth worker’s necklace? (7)",
+    "answer": "LANYARD",
+    "fodder": [
+      "Sunlight",
+      "earth"
+    ],
+    "indicator": [
+      "reflected",
+      "in"
+    ],
+    "definition": [
+      "worker’s necklace"
+    ],
+    "explanation": "(earth) LAN___D <- reversed RAY (sunlight)",
+    "name": "v1 Miner light struck",
+    "category": "October 17",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|17|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Tantrum prevention for toddler throwing paint on yours truly? (3, 4)",
+    "answer": "NAP TIME",
+    "fodder": [
+      "paint",
+      "yours truly"
+    ],
+    "indicator": [
+      "throwing"
+    ],
+    "definition": [
+      "Tantrum prevention for toddler"
+    ],
+    "explanation": "(anagram of paint) NAPTI + ME (yours truly)",
+    "name": "v2 Seriously? Yours truly?",
+    "category": "October 17",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|17|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Sober sailor’s opening lemon squash (6)",
+    "answer": "SOLEMN",
+    "fodder": [
+      "sailor",
+      "lemon"
+    ],
+    "indicator": [
+      "opening",
+      "squash"
+    ],
+    "definition": [
+      "Sober"
+    ],
+    "explanation": "Sailor + OLEMN (anagram of lemon)",
+    "name": "v3 A drink for the sailor",
+    "category": "October 17",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|17|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Zero-gravity cog using branch of relativity? (6)",
+    "answer": "COUSIN",
+    "fodder": [
+      "cog using"
+    ],
+    "indicator": [
+      "Zero-gravity"
+    ],
+    "definition": [
+      "branch of relativity"
+    ],
+    "explanation": "COg USINg",
+    "name": "v4 Space station machinery",
+    "category": "October 17",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|17|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
