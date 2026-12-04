@@ -10793,6 +10793,212 @@
     }
   },
   {
+    "clue": "Silver-and-diamond encrusted second-century antique (4)",
+    "answer": "AGED",
+    "fodder": [
+      "Silver",
+      "diamond",
+      "century"
+    ],
+    "indicator": [
+      "encrusted",
+      "second"
+    ],
+    "definition": [
+      "antique"
+    ],
+    "explanation": "((AG) silver-and-diamonds (D)) AG_D <- cEntury",
+    "name": ">1 Family heirloom",
+    "category": "October 10",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|10|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 3,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Camp is so disorientated without one!? (7)",
+    "answer": "COMPASS",
+    "fodder": [
+      "Camp is so",
+      "one"
+    ],
+    "indicator": [
+      "disorientated",
+      "without"
+    ],
+    "definition": [
+      "Camp is so disorientated without one"
+    ],
+    "explanation": "anagram of CAMP iS SO",
+    "name": ">2 Missing the north",
+    "category": "October 10",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|10|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Elsa & Ros up shit creek without a paddle (7)",
+    "answer": "OARLESS",
+    "fodder": [
+      "Elsa",
+      "Ros"
+    ],
+    "indicator": [
+      "up shit creek"
+    ],
+    "definition": [
+      "without a paddle"
+    ],
+    "explanation": "anagram of ELSAROS",
+    "name": ">3 Language!!",
+    "category": "October 10",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|10|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Hide and seek sides find hiding sides! (4)",
+    "answer": "SKIN",
+    "fodder": [
+      "seek",
+      "find"
+    ],
+    "indicator": [
+      "sides",
+      "hiding sides"
+    ],
+    "definition": [
+      "Hide"
+    ],
+    "explanation": "SeeK + fINd",
+    "name": ">4 Seek & hide",
+    "category": "October 10",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|10|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Cast, cast or cast? (6)",
+    "answer": "ACTORS",
+    "fodder": [
+      "or cast"
+    ],
+    "indicator": [
+      "cast"
+    ],
+    "definition": [
+      "Cast,"
+    ],
+    "explanation": "anagram of OR CAST",
+    "name": "v1 Casting casted casts",
+    "category": "October 10",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|10|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Sarcastic remark partially retracted thanks to translator? (5)",
+    "answer": "MERCI",
+    "fodder": [
+      "Sarcastic remark"
+    ],
+    "indicator": [
+      "partially",
+      "retracted"
+    ],
+    "definition": [
+      "thanks to translator"
+    ],
+    "explanation": "kraMER CItsacras (reversed sarcastic remark)",
+    "name": "v2 Sarcasticly ungrateful",
+    "category": "October 10",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|10|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Mostly gray and red reflective marker (6)",
+    "answer": "GRADER",
+    "fodder": [
+      "gray",
+      "red"
+    ],
+    "indicator": [
+      "Mostly",
+      "reflective"
+    ],
+    "definition": [
+      "marker"
+    ],
+    "explanation": "GRAy + DER (reversed red)",
+    "name": "v3 An exotic pen",
+    "category": "October 10",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|10|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Stop discussing huge pimple under date’s 8-across (6)",
+    "answer": "DESIST",
+    "fodder": [
+      "huge pimple",
+      "date"
+    ],
+    "indicator": [
+      "discussing",
+      "8-across",
+      "under"
+    ],
+    "definition": [
+      "Stop"
+    ],
+    "explanation": "DatE + SIST (≈cyst)",
+    "name": "v4 Indicator clue (8-across is >4)",
+    "category": "October 10",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|10|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
