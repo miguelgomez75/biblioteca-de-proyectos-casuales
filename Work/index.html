@@ -49,6 +49,13 @@ select:focus,input:focus{border-color:var(--accent)}
 .docx-viewport{max-height:700px;overflow:auto;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.6rem}
 .docx-loading,.docx-error,.docx-empty{font:13px var(--font-ui);padding:1rem;color:var(--text-2);text-align:center}
 .docx-error{color:var(--bad)}
+.docx-empty{border:1.5px dashed var(--border-2);border-radius:var(--radius);margin:.2rem;padding:2.2rem 1rem}
+.docx-empty b{color:var(--text)}
+.docx-note{font:12px var(--font-mono);color:var(--text-2);margin-top:8px;min-height:0}.docx-note:empty{display:none}.docx-note.err{color:var(--bad)}
+.drop-overlay{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(12,12,16,.82);padding:1.5rem}
+.drop-overlay.on{display:flex}
+.drop-overlay div{width:min(560px,100%);text-align:center;padding:3rem 1.5rem;border:2px dashed var(--accent);border-radius:var(--radius-lg);background:var(--accent-dim);color:var(--accent);font:600 18px var(--font-ui);pointer-events:none}
+.drop-overlay small{display:block;margin-top:8px;font:12px var(--font-mono);color:var(--text-2);font-weight:400}
 /* docx-preview ya trae sus propios estilos (fuentes, colores, tamaño de página…),
    que son justamente los que hacen que el documento se vea "tal cual". Aquí solo
    le damos una sombra para que cada página se note como una hoja de verdad.
@@ -177,9 +184,10 @@ select:focus,input:focus{border-color:var(--accent)}
   <div id="panel-reader" class="card">
     <div class="section-title">Lector de documentos<button class="btn sm" id="docx-open">Abrir .docx</button></div>
     <input type="file" id="docx-file" accept=".docx" multiple hidden>
+    <div class="docx-note" id="docx-note" role="status"></div>
     <div class="docx-tabs" id="docx-tabs"></div>
     <div class="docx-viewport" id="docx-viewport">
-      <div class="docx-empty" id="docx-empty">Abre uno o varios archivos .docx para verlos aquí, tal y como están en Word.</div>
+      <div class="docx-empty" id="docx-empty"><b>Arrastra aquí tus archivos .docx</b> o usa el botón «Abrir .docx»<br>Puedes abrir varios a la vez y verlos tal y como están en Word.</div>
     </div>
   </div>
 
@@ -428,6 +436,34 @@ $('#docx-file').addEventListener('change', e => {
   [...e.target.files].forEach(openDocxFile);
   e.target.value = '';
 });
+
+/* Arrastrar y soltar: se puede soltar en cualquier punto de la página (como en Drive).
+   Solo se aceptan .docx; el resto se ignora con un aviso. */
+(function () {
+  const ov = document.createElement('div');
+  ov.className = 'drop-overlay';
+  ov.innerHTML = '<div>Suelta aquí para abrir<small>archivos .docx (puedes soltar varios)</small></div>';
+  document.body.appendChild(ov);
+  const hasFiles = e => e.dataTransfer && [...(e.dataTransfer.types || [])].indexOf('Files') !== -1;
+  let depth = 0, noteTimer = 0;
+  const note = (t, err) => {
+    const n = $('#docx-note'); n.textContent = t; n.className = 'docx-note' + (err ? ' err' : '');
+    clearTimeout(noteTimer); if (t) noteTimer = setTimeout(() => { n.textContent = ''; }, 6000);
+  };
+  window.addEventListener('dragenter', e => { if (!hasFiles(e)) return; e.preventDefault(); depth++; ov.classList.add('on'); });
+  window.addEventListener('dragover', e => { if (!hasFiles(e)) return; e.preventDefault(); e.dataTransfer.dropEffect = 'copy'; });
+  window.addEventListener('dragleave', e => { if (!hasFiles(e)) return; if (--depth <= 0) { depth = 0; ov.classList.remove('on'); } });
+  window.addEventListener('drop', e => {
+    if (!hasFiles(e)) return;
+    e.preventDefault(); depth = 0; ov.classList.remove('on');
+    const all = [...e.dataTransfer.files], ok = all.filter(f => /\.docx$/i.test(f.name));
+    ok.forEach(openDocxFile);
+    if (!ok.length) note('Solo se pueden abrir archivos .docx.', true);
+    else if (ok.length < all.length) note('Se han abierto ' + ok.length + ' archivo(s) .docx; se ignoraron ' + (all.length - ok.length) + ' que no lo eran.', true);
+    else $('#panel-reader').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+  });
+  window.addEventListener('blur', () => { depth = 0; ov.classList.remove('on'); });
+})();
 
 /* ════════════════════════════════════════════════════════════════
    MÓDULO 2B · ANÁLISIS DE PREGUNTAS (.docx → campos a rellenar)
