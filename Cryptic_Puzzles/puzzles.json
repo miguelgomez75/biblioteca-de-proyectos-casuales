@@ -11435,6 +11435,235 @@
     }
   },
   {
+    "clue": "Jill thrashed Jack in mean post (6)",
+    "answer": "PILLAR",
+    "fodder": [
+      "Jill",
+      "Jack",
+      "mean"
+    ],
+    "indicator": [
+      "thrashed",
+      "in"
+    ],
+    "definition": [
+      "post"
+    ],
+    "explanation": "(mean) P___AR <- jILL",
+    "name": ">1 Broken browser bond",
+    "category": "October 31",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|31|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Plastic nighties? Avoid hot lights (7)",
+    "answer": "IGNITES",
+    "fodder": [
+      "nighties",
+      "hot"
+    ],
+    "indicator": [
+      "Plastic",
+      "Avoid"
+    ],
+    "definition": [
+      "lights"
+    ],
+    "explanation": "anagram of NIGhTIES",
+    "name": ">2 Inflammable Issue",
+    "category": "October 31",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|31|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Repositioned “Coiling” chapter of “Guide to Vipers” (7)",
+    "answer": "PIVOTED",
+    "fodder": [
+      "Guide to Vipers"
+    ],
+    "indicator": [
+      "Coiling",
+      "chapter of"
+    ],
+    "definition": [
+      "Repositioned"
+    ],
+    "explanation": "srePIV OT EDiug (reversed guide to vipers)",
+    "name": ">3 Hahah, not funny, didn't laught",
+    "category": "October 31",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|31|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "That’s rare - 007 lost face going after maid on Hinge! (7)",
+    "answer": "DIAMOND",
+    "fodder": [
+      "007",
+      "maid"
+    ],
+    "indicator": [
+      "lost face",
+      "going after",
+      "on Hinge"
+    ],
+    "definition": [
+      "That’s rare"
+    ],
+    "explanation": "(maid anagram) DIAM + bOND (007)",
+    "name": ">4 Secret mission",
+    "category": "October 31",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|31|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Lodge 7th and 8th complaint by November (3)",
+    "answer": "INN",
+    "fodder": [
+      "complaint",
+      "November"
+    ],
+    "indicator": [
+      "7th and 8th"
+    ],
+    "definition": [
+      "Lodge"
+    ],
+    "explanation": "complaINt + N (november in phonetic)",
+    "name": "v1 8 in 11 months wow",
+    "category": "October 31",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|31|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "D_sney an_hem (3, 2, 2)",
+    "answer": "LET IT GO",
+    "fodder": [
+      ""
+    ],
+    "indicator": [
+      "D_sney an_hem"
+    ],
+    "definition": [
+      "D_sney an_hem"
+    ],
+    "explanation": "the letters that were LET GO are IT",
+    "name": "v2 Castle with fireworks, you know what's coming",
+    "category": "October 31",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|31|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Boarded top deck, pursuing rowing desire (7)",
+    "answer": "RESIDED",
+    "fodder": [
+      "deck",
+      "desire"
+    ],
+    "indicator": [
+      "top",
+      "pursuing",
+      "rowing"
+    ],
+    "definition": [
+      "Boarded"
+    ],
+    "explanation": "(anagram of desire) RESIDE + Deck",
+    "name": "v3 Card play",
+    "category": "October 31",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|31|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Favoured one foot-long: Italian meatballs, pickles, egg & dijon toppings (6)",
+    "answer": "LIMPED",
+    "fodder": [
+      "long: Italian meatballs, pickles, egg & dijon"
+    ],
+    "indicator": [
+      "toppings"
+    ],
+    "definition": [
+      "Favoured one foot"
+    ],
+    "explanation": "Long: Italian Meatballs, Pickles, Egg & Dijon",
+    "name": "v4 Golden limb",
+    "category": "October 31",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|31|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Seconds of every life pass by (3)",
+    "answer": "VIA",
+    "fodder": [
+      "every life pass"
+    ],
+    "indicator": [
+      "Seconds of"
+    ],
+    "definition": [
+      "by"
+    ],
+    "explanation": "eVery lIfe pAss",
+    "name": "v5 No shit sherlock, time flies",
+    "category": "October 31",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|31|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
