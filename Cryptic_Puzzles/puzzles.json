@@ -29366,5 +29366,368 @@
     "name": "04-Hospital's rush hour",
     "category": "December",
     "group": "Dailys 2026"
+  },
+  {
+    "clue": "Republican aunt ignores uncle's left-wing outburst (4)",
+    "answer": "RANT",
+    "fodder": [
+      "Republican",
+      "aunt",
+      "uncle"
+    ],
+    "indicator": [
+      "ignores",
+      "left-wing"
+    ],
+    "definition": [
+      "outburst"
+    ],
+    "explanation": "(republican) R + AuNT",
+    "name": "05-Political argument",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "I dipped into my savings? (5)",
+    "answer": "MONEY",
+    "fodder": [
+      "I",
+      "my"
+    ],
+    "indicator": [
+      "dipped into"
+    ],
+    "definition": [
+      "savings"
+    ],
+    "explanation": "M___Y <- ONE (I)",
+    "name": "06-Investment",
+    "category": "December",
+    "group": "Dailys 2026",
+    "grid": {
+      "id": "dec|06|2026-bonus",
+      "main": true,
+      "r": 1,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Fishnets and frenching!? (6)",
+    "answer": "FETISH",
+    "fodder": [
+      "Fish",
+      "and"
+    ],
+    "indicator": [
+      "nets",
+      "frenching"
+    ],
+    "definition": [
+      "Fishnets and frenching"
+    ],
+    "explanation": "F__ISH <- ET (and in french)",
+    "name": "06-X1 Sex-shop stock",
+    "category": "December 6",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|06|2026-bonus",
+      "main": false,
+      "r": 0,
+      "c": 3,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Relative speed of light nears zero using anti-gravity (6)",
+    "answer": "COUSIN",
+    "fodder": [
+      "speed of light",
+      "zero",
+      "using"
+    ],
+    "indicator": [
+      "anti-gravity"
+    ],
+    "definition": [
+      "Relative"
+    ],
+    "explanation": "(speed of light) C + O (zero) + USINg",
+    "name": "06-X2 Hawkin's secondary studies",
+    "category": "December 6",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|06|2026-bonus",
+      "main": false,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Family film classic loses copyright protection, finally plagiarisable? (6)",
+    "answer": "LASSIE",
+    "fodder": [
+      "classic",
+      "plagiarisable"
+    ],
+    "indicator": [
+      "loses copyright protection",
+      "finally"
+    ],
+    "definition": [
+      "Family film"
+    ],
+    "explanation": "cLASSIc + plagiarisablE",
+    "name": "07-Public domain Mickey",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Ancient ruins include what’s left of Stonehenge, for example (8)",
+    "answer": "INSTANCE",
+    "fodder": [
+      "Ancient",
+      "Stonehenge"
+    ],
+    "indicator": [
+      "ruins",
+      "include",
+      "what’s left of"
+    ],
+    "definition": [
+      "example"
+    ],
+    "explanation": "(anagram of ancient) IN_TANCE <- Stonehenge",
+    "name": "08-Ancient 2x1",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Slightly shifted what is budgeted after Q3 loss? (6)",
+    "answer": "BUDGED",
+    "fodder": [
+      "budgeted"
+    ],
+    "indicator": [
+      "after Q3 loss"
+    ],
+    "definition": [
+      "Slightly shifted"
+    ],
+    "explanation": "BUDGetED",
+    "name": "09-Budget change",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Meet for naked scenes, securing Oscar number five (7)",
+    "answer": "CONVENE",
+    "fodder": [
+      "scenes",
+      "Oscar",
+      "number",
+      "five"
+    ],
+    "indicator": [
+      "naked",
+      "securing"
+    ],
+    "definition": [
+      "Meet"
+    ],
+    "explanation": "sC___ENEs <- (oscar in phonetic) O + N (number) + V (5 in roman)",
+    "name": ">1 Porn film gains an oscar",
+    "category": "October 24",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|24|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Regretted pressing exit button… saved? (7)",
+    "answer": "RESCUED",
+    "fodder": [
+      "Regretted",
+      "exit button"
+    ],
+    "indicator": [
+      "pressing"
+    ],
+    "definition": [
+      "saved"
+    ],
+    "explanation": "(regretted) R___UED <- ESC (exit button)",
+    "name": ">2 Unsaved progress got lost",
+    "category": "October 24",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|24|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "One weeps over superficial actor’s atmospheric lines? (7)",
+    "answer": "ISOBARS",
+    "fodder": [
+      "One",
+      "weeps",
+      "actor"
+    ],
+    "indicator": [
+      "over",
+      "superficial"
+    ],
+    "definition": [
+      "atmospheric lines"
+    ],
+    "explanation": "(one) I + SOB__S (weeps) <- ActoR",
+    "name": ">3 Trashy performance",
+    "category": "October 24",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|24|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Perhaps contacts Elly, disheartened. Are we breaking up? (7)",
+    "answer": "EYEWEAR",
+    "fodder": [
+      "Elly",
+      "Are we"
+    ],
+    "indicator": [
+      "disheartened",
+      "breaking up"
+    ],
+    "definition": [
+      "Perhaps contacts"
+    ],
+    "explanation": "EllY + EWEAR (anagram of are we)",
+    "name": ">4 The end of the bond",
+    "category": "October 24",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|24|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Script for antidote, injecting sulphur intravenously (7)",
+    "answer": "CURSIVE",
+    "fodder": [
+      "antidote",
+      "sulphur",
+      "intravenously"
+    ],
+    "indicator": [
+      "injecting"
+    ],
+    "definition": [
+      "Script"
+    ],
+    "explanation": "(antidote) CUR___E <- (shulpur) S + IV (intravenously)",
+    "name": "v1 Medical shenanigans",
+    "category": "October 24",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|24|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Love child upset over chore scrubbing hotel (2, 5)",
+    "answer": "NO SCORE",
+    "fodder": [
+      "child",
+      "chore",
+      "hotel"
+    ],
+    "indicator": [
+      "upset",
+      "over",
+      "scrubbing"
+    ],
+    "definition": [
+      "Love"
+    ],
+    "explanation": "((child) anagram of son) NOS + ChORE",
+    "name": "v2 Overworked kid",
+    "category": "October 24",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|24|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Cousin of ostrich, teal, cuckoo, parrot? (7)",
+    "answer": "EMULATE",
+    "fodder": [
+      "Cousin of ostrich",
+      "teal"
+    ],
+    "indicator": [
+      "cuckoo"
+    ],
+    "definition": [
+      "parrot"
+    ],
+    "explanation": "(cousin of ostrich) EMU + LATE (anagram of teal)",
+    "name": "v3 Bird gathering",
+    "category": "October 24",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|24|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "“Interminable rudeness” snapped customer (3, 4)",
+    "answer": "END USER",
+    "fodder": [
+      "rudeness"
+    ],
+    "indicator": [
+      "Interminable",
+      "snapped"
+    ],
+    "definition": [
+      "customer"
+    ],
+    "explanation": "anagram of RUDENESs",
+    "name": "v4 The client ISN'T always right (in fact mostly isn't)",
+    "category": "October 24",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "oct|24|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
   }
 ]
