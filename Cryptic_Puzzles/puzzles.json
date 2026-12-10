@@ -11664,6 +11664,211 @@
     }
   },
   {
+    "clue": "Back in work (Saturday job) (4)",
+    "answer": "TASK",
+    "fodder": [
+      "work (Saturday"
+    ],
+    "indicator": [
+      "Back",
+      "in"
+    ],
+    "definition": [
+      "job"
+    ],
+    "explanation": "yadruTAS Krow (reversed work saturday)",
+    "name": ">1 Weekend work? Worser than worse",
+    "category": "November 7",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|07|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Removing underwear, cobra hunter decapitated adder (7)",
+    "answer": "COUNTER",
+    "fodder": [
+      "cobra",
+      "hunter"
+    ],
+    "indicator": [
+      "Removing underwear",
+      "decapitated"
+    ],
+    "definition": [
+      "adder"
+    ],
+    "explanation": "CObra + hUNTER",
+    "name": ">2 Ohh sh*t, not the 2nd head",
+    "category": "November 7",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|07|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Take off trench-coat after third cocktail (5, 2)",
+    "answer": "CATCH ON",
+    "fodder": [
+      "trench-coat"
+    ],
+    "indicator": [
+      "after third",
+      "cocktail"
+    ],
+    "definition": [
+      "Take off"
+    ],
+    "explanation": "anagram of treNCH COAT",
+    "name": ">3 Drunk naked",
+    "category": "November 7",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|07|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Voice-mailed Penny (4)",
+    "answer": "CENT",
+    "fodder": [
+      "mailed"
+    ],
+    "indicator": [
+      "Voice"
+    ],
+    "definition": [
+      "Penny"
+    ],
+    "explanation": "(mailed) SENT≈",
+    "name": ">4 Zoom called",
+    "category": "November 7",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|07|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "5-across-espionage organization enlisted squat, topless marine (7)",
+    "answer": "AQUATIC",
+    "fodder": [
+      "espionage organization",
+      "squat"
+    ],
+    "indicator": [
+      "5-across",
+      "enlisted",
+      "topless"
+    ],
+    "definition": [
+      "marine"
+    ],
+    "explanation": "((espionage organization) cia reversed) A_____IC <- sQUAT",
+    "name": "v1 Following the trail ah clue",
+    "category": "November 7",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|07|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Wiping up from splattered ketchup in restaurant area (7)",
+    "answer": "KITCHEN",
+    "fodder": [
+      "up",
+      "ketchup in"
+    ],
+    "indicator": [
+      "Wiping",
+      "from",
+      "splattered"
+    ],
+    "definition": [
+      "restaurant area"
+    ],
+    "explanation": "anagram of KETCHup IN",
+    "name": "v2 Is that blood!? no? ok",
+    "category": "November 7",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|07|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "American leader on cliff face with Washington - rock giants! (2, 2)",
+    "answer": "AC DC",
+    "fodder": [
+      "American",
+      "cliff",
+      "Washington"
+    ],
+    "indicator": [
+      "leader",
+      "face"
+    ],
+    "definition": [
+      "rock giants"
+    ],
+    "explanation": "American + Cliff + DC (washington)",
+    "name": "v3 5th face",
+    "category": "November 7",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|07|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Make tier list of all top racers? Ask neighbour’s kid! (4)",
+    "answer": "RANK",
+    "fodder": [
+      "racers? Ask neighbour’s kid"
+    ],
+    "indicator": [
+      "all top"
+    ],
+    "definition": [
+      "Make tier list of"
+    ],
+    "explanation": "Racers? Ask Neighbour’s Kid",
+    "name": "v4 Ask him",
+    "category": "November 7",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|07|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
@@ -29958,5 +30163,83 @@
     "name": "09-Budget change",
     "category": "December",
     "group": "Dailys 2026"
+  },
+  {
+    "clue": "Key striker taking Germany past Finland on the scoreboard? (6)",
+    "answer": "FINGER",
+    "fodder": [
+      "Germany",
+      "Finland"
+    ],
+    "indicator": [
+      "taking",
+      "past",
+      "on the scoreboard"
+    ],
+    "definition": [
+      "Key striker"
+    ],
+    "explanation": "(finland) FIN + GER (germany)",
+    "name": "10-Football consequences",
+    "category": "December",
+    "group": "Dailys 2026",
+    "grid": {
+      "id": "dec|10|2026-bonus",
+      "main": true,
+      "r": 3,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Psychopath muttered icy response on the phone? (6)",
+    "answer": "HAPTIC",
+    "fodder": [
+      "path",
+      "icy"
+    ],
+    "indicator": [
+      "Psycho",
+      "muttered"
+    ],
+    "definition": [
+      "response on the phone"
+    ],
+    "explanation": "(anagram of path) HAPT + I C (≈icy)",
+    "name": "10-X1 Scream start",
+    "category": "December 10",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|10|2026-bonus",
+      "main": false,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Fingertip? (7)",
+    "answer": "POINTER",
+    "fodder": [
+      ""
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "Finger",
+      "tip"
+    ],
+    "explanation": "Double definition",
+    "name": "10-X2 Fingerprint",
+    "category": "December 10",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|10|2026-bonus",
+      "main": false,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
   }
 ]
