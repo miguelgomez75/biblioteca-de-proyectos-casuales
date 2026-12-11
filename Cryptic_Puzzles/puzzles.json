@@ -12077,6 +12077,214 @@
     }
   },
   {
+    "clue": "Post exonerating Emily from family tree scandal (5)",
+    "answer": "AFTER",
+    "fodder": [
+      "Emily",
+      "family tree"
+    ],
+    "indicator": [
+      "exonerating",
+      "from",
+      "scandal"
+    ],
+    "definition": [
+      "Post"
+    ],
+    "explanation": "anagram of FAmily TREe",
+    "name": ">1 Exhiled Emily",
+    "category": "November 21",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|21|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Sleep. Strip. Party. Repeat (7)",
+    "answer": "RESTART",
+    "fodder": [
+      "Sleep",
+      "Party"
+    ],
+    "indicator": [
+      "Strip"
+    ],
+    "definition": [
+      "Repeat"
+    ],
+    "explanation": "(sleep) REST + pARTy",
+    "name": ">2 Put it on a T-Shirt",
+    "category": "November 21",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|21|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Frequent flyer entering Ottawa via Toronto (7)",
+    "answer": "AVIATOR",
+    "fodder": [
+      "Ottawa via Toronto"
+    ],
+    "indicator": [
+      "entering"
+    ],
+    "definition": [
+      "Frequent flyer"
+    ],
+    "explanation": "ottawA VIA TORonto",
+    "name": ">3 Not a bird",
+    "category": "November 21",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|21|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Holy crusade collapsed after you spoke out (6)",
+    "answer": "SACRED",
+    "fodder": [
+      "crusade",
+      "you"
+    ],
+    "indicator": [
+      "collapsed",
+      "after",
+      "spoke",
+      "out"
+    ],
+    "definition": [
+      "Holy"
+    ],
+    "explanation": "anagram of CRuSADE",
+    "name": ">4 The way of St. James",
+    "category": "November 21",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|21|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Lobbies for unfair tax brackets to be lifted (5)",
+    "answer": "ATRIA",
+    "fodder": [
+      "unfair tax"
+    ],
+    "indicator": [
+      "brackets",
+      "to be lifted"
+    ],
+    "definition": [
+      "Lobbies"
+    ],
+    "explanation": "xAT RIAfnu (reversed unfair tax)",
+    "name": "v1 Waiting room",
+    "category": "November 21",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|21|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Old TV producer caving in to bias when hosting “60 minutes” (7)",
+    "answer": "TOSHIBA",
+    "fodder": [
+      "to bias",
+      "60 minutes"
+    ],
+    "indicator": [
+      "caving in",
+      "when hosting"
+    ],
+    "definition": [
+      "Old TV producer"
+    ],
+    "explanation": "(anagram of to bias) TOS_IBA <- H (hour (60 minutes))",
+    "name": "v2 No bias on TV!",
+    "category": "November 21",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|21|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Offensive comedian getting big laugh over funny set (7)",
+    "answer": "ROASTER",
+    "fodder": [
+      "big laugh",
+      "set"
+    ],
+    "indicator": [
+      "over",
+      "funny"
+    ],
+    "definition": [
+      "Offensive comedian"
+    ],
+    "explanation": "(big laugh) ROA___R <- STE (anagram of set)",
+    "name": "v3 Rap battle lookalike",
+    "category": "November 21",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|21|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Kept playing Rod Stewart after wart removal (6)",
+    "answer": "STORED",
+    "fodder": [
+      "Rod Stewart",
+      "wart"
+    ],
+    "indicator": [
+      "playing",
+      "after",
+      "removal"
+    ],
+    "definition": [
+      "Kept"
+    ],
+    "explanation": "anagram of ROD STEwart",
+    "name": "v4 Playing more gracefully",
+    "category": "November 21",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|21|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
