@@ -30241,5 +30241,23 @@
       "c": 2,
       "dir": "down"
     }
+  },
+  {
+    "clue": "Flip from season to season on a podcast? (10)",
+    "answer": "SOMERSAULT",
+    "fodder": [
+      "season",
+      "to season"
+    ],
+    "indicator": [
+      "on a podcast"
+    ],
+    "definition": [
+      "Flip"
+    ],
+    "explanation": "[(season) SUMMER + SALT (to season)]≈",
+    "name": "11-Podcast Cohesion",
+    "category": "December",
+    "group": "Dailys 2026"
   }
 ]
