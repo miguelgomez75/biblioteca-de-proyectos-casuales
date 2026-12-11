@@ -11869,6 +11869,214 @@
     }
   },
   {
+    "clue": "Aunt shockingly gobbled up by empty-sounding monster (6)",
+    "answer": "MUTANT",
+    "fodder": [
+      "Aunt",
+      "empty"
+    ],
+    "indicator": [
+      "shockingly",
+      "gobbled up by",
+      "sounding"
+    ],
+    "definition": [
+      "monster"
+    ],
+    "explanation": "(anagram of aunt) UTAN -> M____T (≈empty)",
+    "name": ">1 Red riding hood got crazier",
+    "category": "November 14",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|14|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Converting? Learn about New Testament for enlightenment? (7)",
+    "answer": "LANTERN",
+    "fodder": [
+      "Learn",
+      "New Testament"
+    ],
+    "indicator": [
+      "Converting",
+      "about"
+    ],
+    "definition": [
+      "for enlightenment"
+    ],
+    "explanation": "(anagram of learn) LA__ERN <- NT (new testament)",
+    "name": ">2 Bible Ad",
+    "category": "November 14",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|14|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Very rare stars uncovered twice with latest telescope (7)",
+    "answer": "TARTARE",
+    "fodder": [
+      "stars",
+      "telescope"
+    ],
+    "indicator": [
+      "uncovered",
+      "twice",
+      "latest"
+    ],
+    "definition": [
+      "Very rare"
+    ],
+    "explanation": "sTARs x2 + telescopE",
+    "name": ">3 Double the stars",
+    "category": "November 14",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|14|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Unlock mobile phone, erase last photograph (4)",
+    "answer": "OPEN",
+    "fodder": [
+      "phone",
+      "photograph"
+    ],
+    "indicator": [
+      "mobile",
+      "erase",
+      "last"
+    ],
+    "definition": [
+      "Unlock"
+    ],
+    "explanation": "anagram of PhONE",
+    "name": ">4 Undesired photo",
+    "category": "November 14",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|14|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Alarm never goes off after one in the Louvre (7)",
+    "answer": "UNNERVE",
+    "fodder": [
+      "never",
+      "one"
+    ],
+    "indicator": [
+      "goes off",
+      "after",
+      "in the Louvre"
+    ],
+    "definition": [
+      "Alarm"
+    ],
+    "explanation": "(one in french) UN + NERVE (anagram of never)",
+    "name": "v1 Well, fix it then, what are you waiting for?",
+    "category": "November 14",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|14|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Mailbag (e.g. a postbag) carried for years between deliveries? (3, 3)",
+    "answer": "AGE GAP",
+    "fodder": [
+      "Mailbag (e.g. a postbag"
+    ],
+    "indicator": [
+      "carried"
+    ],
+    "definition": [
+      "years between deliveries"
+    ],
+    "explanation": "MailbAG (E.G. A Postbag",
+    "name": "v2 Windy old bag",
+    "category": "November 14",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|14|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Hints getting especially obscure? (6)",
+    "answer": "TINGES",
+    "fodder": [
+      "getting especially"
+    ],
+    "indicator": [
+      "obscure"
+    ],
+    "definition": [
+      "Hints"
+    ],
+    "explanation": "getTING ESpecially",
+    "name": "v3 They indead are",
+    "category": "November 14",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|14|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Toddler’s head stuck in toy block sack (3, 2)",
+    "answer": "LET GO",
+    "fodder": [
+      "Toddler",
+      "toy block"
+    ],
+    "indicator": [
+      "head",
+      "stuck in"
+    ],
+    "definition": [
+      "sack"
+    ],
+    "explanation": "(toy block) LE_GO <- Toddler",
+    "name": "v4 How? Just how?",
+    "category": "November 14",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|14|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
