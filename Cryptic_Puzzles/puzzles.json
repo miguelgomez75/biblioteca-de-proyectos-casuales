@@ -12285,6 +12285,219 @@
     }
   },
   {
+    "clue": "Smoke & mirrors: magic rabbit’s head appears in place of master’s (5)",
+    "answer": "CIGAR",
+    "fodder": [
+      "magic",
+      "rabbit",
+      "master"
+    ],
+    "indicator": [
+      "mirrors",
+      "head",
+      "appears in place of"
+    ],
+    "definition": [
+      "Smoke"
+    ],
+    "explanation": "(reversed magic) CIGAM -> CIGAR (Rabbit replaces the m (master))",
+    "name": ">1 Would you like to see a magic trick? No.",
+    "category": "November 28",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|28|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Keep right away from train after Secret Service starts planting uranium (7)",
+    "answer": "SUSTAIN",
+    "fodder": [
+      "right",
+      "train",
+      "Secret Service",
+      "uranium"
+    ],
+    "indicator": [
+      "away from",
+      "after",
+      "starts",
+      "planting"
+    ],
+    "definition": [
+      "Keep"
+    ],
+    "explanation": "Secret _Service <- U (uranium) + TrAIN",
+    "name": ">2 Marie Curie wouldn't have wanted this",
+    "category": "November 28",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|28|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Flute of champagne at recess is not appropriate, principals! (7)",
+    "answer": "OCARINA",
+    "fodder": [
+      "of champagne at recess is not appropriate"
+    ],
+    "indicator": [
+      "principals"
+    ],
+    "definition": [
+      "Flute"
+    ],
+    "explanation": "Of Champagne At Recess Is Not Appropriate",
+    "name": ">3 Alcoholic principals",
+    "category": "November 28",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|28|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Side of lamb, fish (no skin), tea (as discussed)!? (4)",
+    "answer": "LIST",
+    "fodder": [
+      "lamb",
+      "fish",
+      "tea"
+    ],
+    "indicator": [
+      "Side of",
+      "no skin",
+      "as discussed"
+    ],
+    "definition": [
+      "Side of lamb, fish (no skin), tea (as discussed)"
+    ],
+    "explanation": "Lamb + fISh + T (≈tea)",
+    "name": ">4 Follow the recipe (again, as discussed)",
+    "category": "November 28",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|28|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "They need chemistry class to experiment after swapping hands (2, 5)",
+    "answer": "CO STARS",
+    "fodder": [
+      "class to"
+    ],
+    "indicator": [
+      "experiment",
+      "after swapping hands"
+    ],
+    "definition": [
+      "They need chemistry"
+    ],
+    "explanation": "anagram of CRASS TO (swapping l (left) for r (right))",
+    "name": "v1 Frankenstein's disaster leads to amnesia",
+    "category": "November 28",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|28|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "It’s a mess after clearing out gutter on the house (6)",
+    "answer": "GRATIS",
+    "fodder": [
+      "It’s a",
+      "gutter"
+    ],
+    "indicator": [
+      "mess",
+      "after",
+      "clearing out"
+    ],
+    "definition": [
+      "on the house"
+    ],
+    "explanation": "GutteR + ATIS (anagram of itsa)",
+    "name": "v2 Useless cleaning",
+    "category": "November 28",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|28|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Where supermodel might be texting \"are you coming round 🥱\" (6)",
+    "answer": "RUNWAY",
+    "fodder": [
+      "are you",
+      "🥱"
+    ],
+    "indicator": [
+      "texting",
+      "coming round"
+    ],
+    "definition": [
+      "Where supermodel might be"
+    ],
+    "explanation": "(are you≈) RU + NWAY (yawn reversed (🥱))",
+    "name": "v3 Gen Z model",
+    "category": "November 28",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "nov|28|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Lots of tailless strays with only three legs? (5)",
+    "answer": "STOOL",
+    "fodder": [
+      "Lots of"
+    ],
+    "indicator": [
+      "tailless",
+      "strays"
+    ],
+    "definition": [
+      "with only three legs"
+    ],
+    "explanation": "anagram of LOTS Of",
+    "name": "v4 Too many legless, use a cane!",
+    "category": "Weirdplay",
+    "group": "Introduction",
+    "grid": {
+      "id": "nov|28|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
@@ -13021,7 +13234,7 @@
       "coming round"
     ],
     "definition": [
-      "Where supermodel"
+      "Where supermodel might be"
     ],
     "explanation": "",
     "name": "Translations 2",
@@ -30673,6 +30886,63 @@
     ],
     "explanation": "[(season) SUMMER + SALT (to season)]≈",
     "name": "11-Podcast Cohesion",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Briefly and outrageously manspread? (9)",
+    "answer": "AMPERSAND",
+    "fodder": [
+      "manspread"
+    ],
+    "indicator": [
+      "outrageously"
+    ],
+    "definition": [
+      "Briefly and"
+    ],
+    "explanation": "anagram of MANSPREAD",
+    "name": "12-Close your legs you whore!",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Label catches Pink deleting her latest recording (6)",
+    "answer": "TAPING",
+    "fodder": [
+      "Label",
+      "Pink"
+    ],
+    "indicator": [
+      "catches",
+      "deleting her latest"
+    ],
+    "definition": [
+      "recording"
+    ],
+    "explanation": "(label) TA___G <- PINk",
+    "name": "13-Weird names",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Noticed washhouse without water. No use going back (3)",
+    "answer": "SAW",
+    "fodder": [
+      "washhouse",
+      "water",
+      "use"
+    ],
+    "indicator": [
+      "without",
+      "No",
+      "going back"
+    ],
+    "definition": [
+      "Noticed"
+    ],
+    "explanation": "reversed WAShhouse",
+    "name": "14-So you wasting gasoline, then?",
     "category": "December",
     "group": "Dailys 2026"
   }
