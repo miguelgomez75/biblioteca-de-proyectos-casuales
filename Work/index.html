@@ -49,13 +49,6 @@ select:focus,input:focus{border-color:var(--accent)}
 .docx-viewport{max-height:700px;overflow:auto;background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:.6rem}
 .docx-loading,.docx-error,.docx-empty{font:13px var(--font-ui);padding:1rem;color:var(--text-2);text-align:center}
 .docx-error{color:var(--bad)}
-.docx-empty{border:1.5px dashed var(--border-2);border-radius:var(--radius);margin:.2rem;padding:2.2rem 1rem}
-.docx-empty b{color:var(--text)}
-.docx-note{font:12px var(--font-mono);color:var(--text-2);margin-top:8px;min-height:0}.docx-note:empty{display:none}.docx-note.err{color:var(--bad)}
-.drop-overlay{position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;background:rgba(12,12,16,.82);padding:1.5rem}
-.drop-overlay.on{display:flex}
-.drop-overlay div{width:min(560px,100%);text-align:center;padding:3rem 1.5rem;border:2px dashed var(--accent);border-radius:var(--radius-lg);background:var(--accent-dim);color:var(--accent);font:600 18px var(--font-ui);pointer-events:none}
-.drop-overlay small{display:block;margin-top:8px;font:12px var(--font-mono);color:var(--text-2);font-weight:400}
 /* docx-preview ya trae sus propios estilos (fuentes, colores, tamaño de página…),
    que son justamente los que hacen que el documento se vea "tal cual". Aquí solo
    le damos una sombra para que cada página se note como una hoja de verdad.
@@ -184,10 +177,9 @@ select:focus,input:focus{border-color:var(--accent)}
   <div id="panel-reader" class="card">
     <div class="section-title">Lector de documentos<button class="btn sm" id="docx-open">Abrir .docx</button></div>
     <input type="file" id="docx-file" accept=".docx" multiple hidden>
-    <div class="docx-note" id="docx-note" role="status"></div>
     <div class="docx-tabs" id="docx-tabs"></div>
     <div class="docx-viewport" id="docx-viewport">
-      <div class="docx-empty" id="docx-empty"><b>Arrastra aquí tus archivos .docx</b> o usa el botón «Abrir .docx»<br>Puedes abrir varios a la vez y verlos tal y como están en Word.</div>
+      <div class="docx-empty" id="docx-empty">Abre uno o varios archivos .docx para verlos aquí, tal y como están en Word.</div>
     </div>
   </div>
 
@@ -437,34 +429,6 @@ $('#docx-file').addEventListener('change', e => {
   e.target.value = '';
 });
 
-/* Arrastrar y soltar: se puede soltar en cualquier punto de la página (como en Drive).
-   Solo se aceptan .docx; el resto se ignora con un aviso. */
-(function () {
-  const ov = document.createElement('div');
-  ov.className = 'drop-overlay';
-  ov.innerHTML = '<div>Suelta aquí para abrir<small>archivos .docx (puedes soltar varios)</small></div>';
-  document.body.appendChild(ov);
-  const hasFiles = e => e.dataTransfer && [...(e.dataTransfer.types || [])].indexOf('Files') !== -1;
-  let depth = 0, noteTimer = 0;
-  const note = (t, err) => {
-    const n = $('#docx-note'); n.textContent = t; n.className = 'docx-note' + (err ? ' err' : '');
-    clearTimeout(noteTimer); if (t) noteTimer = setTimeout(() => { n.textContent = ''; }, 6000);
-  };
-  window.addEventListener('dragenter', e => { if (!hasFiles(e)) return; e.preventDefault(); depth++; ov.classList.add('on'); });
-  window.addEventListener('dragover', e => { if (!hasFiles(e)) return; e.preventDefault(); e.dataTransfer.dropEffect = 'copy'; });
-  window.addEventListener('dragleave', e => { if (!hasFiles(e)) return; if (--depth <= 0) { depth = 0; ov.classList.remove('on'); } });
-  window.addEventListener('drop', e => {
-    if (!hasFiles(e)) return;
-    e.preventDefault(); depth = 0; ov.classList.remove('on');
-    const all = [...e.dataTransfer.files], ok = all.filter(f => /\.docx$/i.test(f.name));
-    ok.forEach(openDocxFile);
-    if (!ok.length) note('Solo se pueden abrir archivos .docx.', true);
-    else if (ok.length < all.length) note('Se han abierto ' + ok.length + ' archivo(s) .docx; se ignoraron ' + (all.length - ok.length) + ' que no lo eran.', true);
-    else $('#panel-reader').scrollIntoView({ block: 'nearest', behavior: 'smooth' });
-  });
-  window.addEventListener('blur', () => { depth = 0; ov.classList.remove('on'); });
-})();
-
 /* ════════════════════════════════════════════════════════════════
    MÓDULO 2B · ANÁLISIS DE PREGUNTAS (.docx → campos a rellenar)
    ════════════════════════════════════════════════════════════════
@@ -486,6 +450,7 @@ $('#docx-file').addEventListener('change', e => {
    (warns[]) no la bloquean: opción vacía, texto flotante ignorado…
    ════════════════════════════════════════════════════════════════ */
 const QCFG = {
+  stripVFPunctuation: true,     // en preguntas VRAI/FAUX por frase, la pareja se copia sin el punto final («VRAI» y no «VRAI.»)
   optionFeedbackJoin: ' ',      // cómo unir una retroalimentación de opción repartida en varios párrafos
   imageText: '<<Aquí hay una imagen>>',
   chartText: '<<Aquí hay un gráfico>>'
@@ -503,14 +468,21 @@ const WNS = 'http://schemas.openxmlformats.org/wordprocessingml/2006/main';
 const RX_GUIDE = /^\s*(gu[ií]a|guide)\s+(de\s+|d['’]\s*)?(respuesta|resposta|r[eé]ponse|response|answer)s?\s*:?\s*$|^\s*(answer|response)\s+(guide|key)\s*:?\s*$/i;
 const RX_MARK = /^\s*(IN)?CORR(?:ETA|ECTA|ECT|ECTE|ETO|ECTO)\b\s*[.:;!\-–—]*\s*/i;
 const RX_MARK_INLINE = /(?:^|[\s.!?)\]»"”])((?:IN)?CORR(?:ETA|ECTA|ECT|ECTE|ETO|ECTO)\b)/;
-// Encabezado de bloque («Bloque 1: …», «Bloco 1. …», «Block 1 – …», «Bloc 1 : …», «Bloco Comum. …»): instrucciones para montar el cuestionario, no son parte de ninguna pregunta
-const RX_BLOCK = /^\s*(?:bloque|bloco|block|bloc)\s*(?:\d+\s*[.:\-–—)]|(?:comum|com[uú]n|common|commun)\b)/i;
+// Encabezado de bloque («Bloque 1: …», «Bloco A. …», «Bloc E. …», «Block 1 – …», «Bloco Comum. …», «Bloc commun»): instrucciones para montar el cuestionario, no son parte de ninguna pregunta
+const RX_BLOCK = /^\s*(?:bloque|bloco|block|bloc)\s*(?:\d+|[A-Za-z]{1,4})\s*[.:\-–—)]|^\s*(?:bloque|bloco|block|bloc)\s*(?:comum|com[uú]n|common|commun)\b/i;
 // Puntuación al final del enunciado: «(0,75 pontos)», «(1 punto)», «(0.5 points)»…
 // Comentarios de puntuación entre paréntesis dentro del enunciado: «(0,75 pontos)», «(1 punto)»,
 // «(Cada item vale 0,05)», «(cada acierto vale 0,5 puntos)»…  Deben llevar un número y una palabra de puntuación.
 const RX_PAREN = /\(\s*([^()]*\d[^()]*?)\s*\)/g;
 const RX_SCORE_ANY = /\b(vale|valem|valen|valor|valeur|vaut|worth|value|pontos?|puntos?|points?|pts?|punts?|cada)\b/i;
 const RX_SCORE_STRONG = /\b(vale|valem|valen|valor|worth|pontos?|puntos?|points?)\b/i;
+// Verdadero/falso como marca de una frase («… el alumno. VRAI.», «FAUX.», «Verdadeiro.»)
+const VF_WORDS = 'vrai|faux|verdadero|verdadera|verdadeiro|verdadeira|falso|falsa|true|false';
+const VF_CAP = w => w.charAt(0).toUpperCase() + w.slice(1);
+const RX_VF_ONLY = new RegExp('^\\s*(?:' + VF_WORDS + ')\\s*[.:;!]*\\s*$', 'i');
+// al final de un párrafo: en MAYÚSCULAS tras cualquier espacio/punto, o Capitalizada tras fin de frase
+const RX_VF_TAIL_UP = new RegExp('(?:^|[\\s.!?)\\]»"”])(' + VF_WORDS.split('|').map(w => w.toUpperCase()).join('|') + ')\\s*[.:;!]*\\s*$');
+const RX_VF_TAIL_CAP = new RegExp('(?:^|[.!?)\\]»"”]\\s*)(' + VF_WORDS.split('|').map(VF_CAP).join('|') + ')\\s*[.:;!]*\\s*$');
 const RX_TRUE = /\b(verdadero|verdadeiro|verdadera|verdadeira|true|vrai)\b/i;
 const RX_FALSE = /\b(falso|falsa|false|faux|fausse)\b/i;
 
@@ -696,11 +668,22 @@ function buildQuestion(cur, n) {
       // posterior o de una línea. Si no hay marca, título = la opción y retroalimentación = lo demás.
       const pieces = [o.title, ...o.fb.map(it => blocksToText([it]))];
       let hit = -1, cut = 0;
+      const cands = (p, k) => {
+        const out = [];
+        const m1 = RX_MARK_INLINE.exec(p); if (m1) out.push(m1.index + m1[0].length - m1[1].length);
+        if (k > 0 && RX_MARK.test(p)) out.push(0);
+        const mm = /\n\s*((?:IN)?CORR(?:ETA|ECTA|ECT|ECTE|ETO|ECTO)\b)/i.exec(p); if (mm) out.push(mm.index + mm[0].length - mm[1].length);
+        // VRAI/FAUX: un párrafo que es solo eso, o al final del texto de la opción (nunca si es la opción entera: «Verdadero.»)
+        if (k > 0 && RX_VF_ONLY.test(p)) out.push(0);
+        for (const rx of [RX_VF_TAIL_UP, RX_VF_TAIL_CAP]) {
+          const mv = rx.exec(p);
+          if (mv) { const c = mv.index + mv[0].lastIndexOf(mv[1]); if (k > 0 || c > 0) out.push(c); }
+        }
+        return out;
+      };
       for (let k = 0; k < pieces.length && hit < 0; k++) {
-        const p = pieces[k], m1 = RX_MARK_INLINE.exec(p);
-        if (m1) { hit = k; cut = m1.index + m1[0].length - m1[1].length; }
-        else if (k > 0 && RX_MARK.test(p)) { hit = k; cut = 0; }
-        else { const mm = /\n\s*((?:IN)?CORR(?:ETA|ECTA|ECT|ECTE|ETO|ECTO)\b)/i.exec(p); if (mm) { hit = k; cut = mm.index + mm[0].length - mm[1].length; } }
+        const c = cands(pieces[k], k);
+        if (c.length) { hit = k; cut = Math.min(...c); }
       }
       let raw;
       if (hit < 0) raw = pieces.slice(1).filter(Boolean).join(QCFG.optionFeedbackJoin).trim();
@@ -715,8 +698,18 @@ function buildQuestion(cur, n) {
     });
     const A = opts[0] && opts[0].title, B = opts[1] && opts[1].title;
     const isTF = opts.length === 2 && ((RX_TRUE.test(A) && RX_FALSE.test(B)) || (RX_FALSE.test(A) && RX_TRUE.test(B)));
-    q.type = isTF ? 'tf' : 'mc';
-    if (!q.errors.length) {
+    // Si TODAS las opciones llevan solo VRAI/FAUX (y ninguna CORRECTA/INCORRECTA) no es una opción múltiple:
+    // es una combinatoria donde a cada frase se le asigna verdadero o falso.
+    const isVFComb = opts.length >= 2 && opts.every(o => o.fbText !== undefined && RX_VF_ONLY.test(o.fbText));
+    q.type = isVFComb ? 'comb' : isTF ? 'tf' : 'mc';
+    if (isVFComb && !q.errors.length) {
+      q.warns.push('Cada opción lleva VRAI/FAUX (verdadero o falso por frase): tratada como combinatoria.');
+      q.fields = [{ label: 'Enunciado', text: stem }];
+      opts.forEach((o, i) => {
+        q.fields.push({ label: 'Apartado ' + (i + 1) + ' · título', text: o.title });
+        q.fields.push({ label: 'Apartado ' + (i + 1) + ' · pareja', text: QCFG.stripVFPunctuation ? o.fbText.replace(/\s*[.:;!]+\s*$/, '').trim() : o.fbText });
+      });
+    } else if (!q.errors.length) {
       const tag = o => o.correct === null ? null : o.correct ? 'correcta' : 'incorrecta';
       if (isTF) {
         q.fields = [
@@ -849,6 +842,13 @@ async function parseDocxQuestions(buf) {
       if (mainAbs === null) mainAbs = it.np.abs;
       cur = { shown: it.np.value, first: it, items: [], guide: false };
       continue;
+    }
+    if (it.kind === 'p' && it.text.includes('\n')) {      // «…texto.⏎Bloc E. …» en el mismo párrafo
+      const ls = it.text.split('\n'), bi = ls.findIndex((l, i) => i > 0 && RX_BLOCK.test(l));
+      if (bi > 0) {
+        blockNotes.push({ text: ls.slice(bi).join(' ').trim(), before: (cur ? cur.shown : last) + 1 });
+        it.text = ls.slice(0, bi).join('\n').trim();
+      }
     }
     if (it.kind === 'p' && it.text && !isOptionItem(it) && RX_BLOCK.test(it.text)) {
       blockNotes.push({ text: it.text, before: (cur ? cur.shown : last) + 1 });   // se aplica a la pregunta siguiente
