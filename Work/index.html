@@ -751,6 +751,11 @@ function buildQuestion(cur, n) {
     // es una combinatoria donde a cada frase se le asigna verdadero o falso.
     const isVFComb = opts.length >= 2 && opts.every(o => o.fbText !== undefined && RX_VF_ONLY.test(o.fbText));
     q.type = isVFComb ? 'comb' : isTF ? 'tf' : 'mc';
+    // Recuento de correctas/incorrectas (para el reparto +100 % / −100 % en las de varias correctas)
+    q.nOk = opts.filter(o => o.correct === true).length;
+    q.nKo = opts.filter(o => o.correct === false).length;
+    q.nUnk = opts.filter(o => o.correct === null).length;
+    q.nMissing = slots.filter(o => o.missing).length;
     if (isVFComb && !q.errors.length) {
       q.warns.push('Cada opción lleva VRAI/FAUX (verdadero o falso por frase): tratada como combinatoria.');
       q.fields = [{ label: 'Enunciado', text: stem }];
@@ -1171,6 +1176,13 @@ function updateFieldsPanel() {
   (parsed.blocks || []).filter(b => b.before === q.n).forEach(b => { h += '<div class="q-alert info">Aquí empieza un bloque (solo informativo): ' + esc(b.text) + '</div>'; });
   if (parsed.selfEval) h += '<div class="q-alert info">Puntuación (solo informativo): 0 · autoevaluación (test/tarea)</div>';
   else if (q.points) h += '<div class="q-alert info">Puntuación (solo informativo): ' + esc(q.points) + '</div>';
+  if (q.type === 'mc' && q.nOk > 1) {
+    const pc = n => (Math.round(10000 / n) / 100).toString().replace('.', ',') + ' %';
+    h += '<div class="q-alert info"><b>Varias correctas:</b> ' + q.nOk + ' correctas · ' + q.nKo + ' incorrectas' +
+      ' → cada correcta <b>+' + pc(q.nOk) + '</b>' + (q.nKo ? ' · cada incorrecta <b>−' + pc(q.nKo) + '</b>' : '') +
+      (q.nUnk ? ' · ⚠ ' + q.nUnk + ' sin marca CORRETA/INCORRETA' : '') +
+      (q.nMissing ? ' · ⚠ faltan ' + q.nMissing + ' opción(es) en el documento: el recuento puede estar incompleto' : '') + '</div>';
+  }
   q.errors.forEach(e => { h += '<div class="q-alert bad">⚠ No se puede tratar en el index: ' + esc(e) + '</div>'; });
   q.warns.forEach(w => { h += '<div class="q-alert warn">' + esc(w) + '</div>'; });
   if (q.fields.length) {
