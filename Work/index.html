@@ -99,6 +99,7 @@ select:focus,input:focus{border-color:var(--accent)}
 .q-fields{display:flex;flex-direction:column;gap:6px;max-height:340px;overflow-y:auto;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
 .q-field{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--border);border-radius:8px;background:var(--surface-2);padding:7px 10px}
 .q-field.copied{border-color:var(--good)}
+.q-field.miss{border-style:dashed;border-color:var(--accent);opacity:.85}
 .q-field .body{flex:1;min-width:0}
 .q-field .lbl{font:11px var(--font-mono);color:var(--text-2);margin-bottom:3px;display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .q-field.copied .lbl{color:var(--good)}
@@ -693,11 +694,22 @@ function buildQuestion(cur, n) {
       else if (it.kind === 'tbl' || it.text) opts[opts.length - 1].fb.push(it);
     }
     if (opts.length < 2) q.errors.push('Solo hay ' + opts.length + ' opción(es); se esperan al menos 2.');
-    opts.forEach((o, i) => {
-      if (o.value !== i + 1) q.errors.push('Salto en las letras de las opciones: en la posición ' + (i + 1) + ' aparece «' + letterOf(o.value) + ')» y se esperaba «' + letterOf(i + 1) + ')».');
+    // Letras: una opción que falta (p.ej. está en un encabezado o cuadro de texto) NO bloquea la pregunta:
+    // se avisa, se deja un hueco marcado como «falta» en su sitio y el resto de campos se pueden copiar.
+    // Letras repetidas o reiniciadas sí se consideran un fallo de estructura.
+    const slots = []; let prevLetter = 0;
+    opts.forEach(o => {
+      if (o.value > prevLetter + 1) {
+        const miss = [];
+        for (let v = prevLetter + 1; v < o.value; v++) { miss.push(v); slots.push({ missing: true, value: v }); }
+        q.warns.push('Falta la opción ' + miss.map(v => letterOf(v) + ')').join(', ') + ': no se encuentra en el documento (¿está en un encabezado o cuadro de texto?). Hay que rellenarla a mano; el resto de campos sí se pueden copiar.');
+      } else if (o.value <= prevLetter) {
+        q.errors.push('Letras repetidas o reiniciadas: tras «' + letterOf(prevLetter) + ')» aparece «' + letterOf(o.value) + ')».');
+      }
+      slots.push(o); prevLetter = o.value;
     });
     opts.forEach((o, i) => {
-      const L = letterOf(i + 1) + ')';
+      const L = letterOf(o.value) + ')';
       // El texto de la opción puede ocupar varios párrafos y la marca CORRETA./INCORRETA. puede ir al
       // final de uno de ellos. Se busca la PRIMERA marca entre la opción y la siguiente: lo anterior es
       // el título y desde la marca hasta la siguiente opción es la retroalimentación (tal cual).
@@ -742,7 +754,12 @@ function buildQuestion(cur, n) {
     if (isVFComb && !q.errors.length) {
       q.warns.push('Cada opción lleva VRAI/FAUX (verdadero o falso por frase): tratada como combinatoria.');
       q.fields = [{ label: 'Enunciado', text: stem }];
-      opts.forEach((o, i) => {
+      slots.forEach((o, i) => {
+        if (o.missing) {
+          q.fields.push({ label: 'Apartado ' + (i + 1) + ' · título', text: '', missing: true });
+          q.fields.push({ label: 'Apartado ' + (i + 1) + ' · pareja', text: '', missing: true });
+          return;
+        }
         q.fields.push({ label: 'Apartado ' + (i + 1) + ' · título', text: o.title });
         q.fields.push({ label: 'Apartado ' + (i + 1) + ' · pareja', text: QCFG.stripVFPunctuation ? o.fbText.replace(/\s*[.:;!]+\s*$/, '').trim() : o.fbText });
       });
@@ -758,8 +775,13 @@ function buildQuestion(cur, n) {
         ];
       } else {
         q.fields = [{ label: 'Enunciado', text: stem }];
-        opts.forEach((o, i) => {
-          const L = letterOf(i + 1);
+        slots.forEach(o => {
+          const L = letterOf(o.value);
+          if (o.missing) {
+            q.fields.push({ label: 'Opción ' + L + ' · título', text: '', missing: true });
+            q.fields.push({ label: 'Opción ' + L + ' · retroalimentación', text: '', missing: true });
+            return;
+          }
           q.fields.push({ label: 'Opción ' + L + ' · título', text: o.title });
           q.fields.push({ label: 'Opción ' + L + ' · retroalimentación', text: o.fbText, tag: tag(o) });
         });
@@ -1139,7 +1161,7 @@ function updateFieldsPanel() {
   const key = cat.id + ':' + idx;
   const done = copiedFields[key] || (copiedFields[key] = new Set());
 
-  let h = '<div class="q-head"><span>Pregunta <b>#' + q.n + '</b> · ' + esc(t.label) + (q.fields.length ? ' · ' + q.fields.length + ' campos' : '') + '</span>';
+  let h = '<div class="q-head"><span>Pregunta <b>#' + q.n + '</b> · ' + esc(t.label) + (q.fields.length ? ' · ' + q.fields.length + ' campos' + (q.fields.some(f => f.missing) ? ' (' + q.fields.filter(f => f.missing).length + ' faltan)' : '') : '') + '</span>';
   const isLast = idx + 1 >= cat.count;
   const isFirst = idx === 0;
   const gotoBtn = id => '<button class="btn sm" id="' + id + 'p"' + (isFirst ? ' disabled title="Es la primera pregunta del formulario"' : '') + '>‹ Anterior</button>' +
@@ -1154,6 +1176,8 @@ function updateFieldsPanel() {
   if (q.fields.length) {
     h += '<div class="q-fields">' + q.fields.map((f, k) => {
       const empty = !f.text;
+      if (f.missing) return '<div class="q-field miss" data-k="' + k + '"><div class="body"><div class="lbl">' + esc(f.label) + '</div>' +
+        '<div class="txt empty">(falta: no se encontró en el documento; rellénalo a mano)</div></div><button class="btn sm" disabled>Falta</button></div>';
       return '<div class="q-field' + (done.has(k) ? ' copied' : '') + '" data-k="' + k + '"><div class="body">' +
         '<div class="lbl">' + esc(f.label) + (f.tag ? '<span class="chip ' + (f.tag === 'correcta' ? 'ok' : 'ko') + '">' + f.tag + '</span>' : '') + '</div>' +
         '<div class="txt' + (empty ? ' empty' : '') + '">' + (empty ? '(vacío)' : esc(f.text)) + '</div></div>' +
@@ -1164,19 +1188,19 @@ function updateFieldsPanel() {
 
   const flash = row => { row.classList.add('copied'); row.querySelector('button').textContent = 'Copiado ✓'; };
   const copyField = async k => {
+    done.add(k);                      // se marca antes de esperar al portapapeles (evita dobles clics)
     await copyText(q.fields[k].text);
-    done.add(k);
     const row = box.querySelector('.q-field[data-k="' + k + '"]');
     if (row) { flash(row); row.scrollIntoView({ block: 'nearest' }); }
   };
-  box.querySelectorAll('.q-field').forEach(row => {
+  box.querySelectorAll('.q-field:not(.miss)').forEach(row => {
     const k = +row.dataset.k;
     row.querySelector('button').addEventListener('click', () => copyField(k));
     row.querySelector('.txt').addEventListener('click', e => { if (q.fields[k].text) e.currentTarget.classList.toggle('open'); });
   });
   const nx = $('#q-next');
   if (nx) nx.addEventListener('click', () => {
-    const k = q.fields.findIndex((f, i) => !done.has(i));
+    const k = q.fields.findIndex((f, i) => !f.missing && !done.has(i));
     if (k < 0) { nx.textContent = 'Todo copiado ✓'; setTimeout(() => { nx.textContent = 'Copiar siguiente ▸'; }, 1200); return; }
     copyField(k);
   });
