@@ -12731,6 +12731,264 @@
     }
   },
   {
+    "clue": "You shouted during Q&A with timeless star: “Bright? Yes. A star? No!” (6)",
+    "answer": "QUASAR",
+    "fodder": [
+      "You",
+      "Q&A",
+      "star"
+    ],
+    "indicator": [
+      "shouted",
+      "during",
+      "with",
+      "timeless"
+    ],
+    "definition": [
+      "“Bright? Yes. A star? No!"
+    ],
+    "explanation": "(you≈) U -> Q_A + StAR",
+    "name": ">1 Cosmological clue",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Call centre for charity restricted by its limitations (3)",
+    "answer": "CRY",
+    "fodder": [
+      "charity"
+    ],
+    "indicator": [
+      "centre for",
+      "restricted by its limitations"
+    ],
+    "definition": [
+      "Call"
+    ],
+    "explanation": "ChaRitY",
+    "name": ">2 Strict ong",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Tear a garment piece to make this? (3)",
+    "answer": "RAG",
+    "fodder": [
+      "Tear a garment"
+    ],
+    "indicator": [
+      "piece"
+    ],
+    "definition": [
+      "Tear a garment piece to make this"
+    ],
+    "explanation": "teaR A Garment",
+    "name": ">3 Unclothe the cloth",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Stop streaming movie premiere after revolting commercial (3)",
+    "answer": "DAM",
+    "fodder": [
+      "movie",
+      "commercial"
+    ],
+    "indicator": [
+      "premiere",
+      "after",
+      "revolting"
+    ],
+    "definition": [
+      "Stop streaming"
+    ],
+    "explanation": "((commercial) ad reversed) DA + Movie",
+    "name": ">4 You're a pirate",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Parrot & magpie took turns getting plucked (3)",
+    "answer": "APE",
+    "fodder": [
+      "magpie"
+    ],
+    "indicator": [
+      "took turns getting plucked"
+    ],
+    "definition": [
+      "Parrot"
+    ],
+    "explanation": "mAgPiE",
+    "name": ">5 ParMag",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Sleep head to toe, after Ed falls out of bed covers cursing? (6)",
+    "answer": "BLEEPS",
+    "fodder": [
+      "Sleep",
+      "Ed",
+      "bed"
+    ],
+    "indicator": [
+      "head to toe",
+      "after",
+      "falls out of"
+    ],
+    "definition": [
+      "covers cursing"
+    ],
+    "explanation": "Bed + LEEPS ((S) head to toe position)",
+    "name": ">6 Like f&$$%? :)",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Insane looking crossword for “beginners” quite rough - clue order defies explanation (1, 1, 4)",
+    "answer": "Q R CODE",
+    "fodder": [
+      "quite rough - clue order defies explanation"
+    ],
+    "indicator": [
+      "beginners"
+    ],
+    "definition": [
+      "Insane looking crossword"
+    ],
+    "explanation": "Quite Rough - Clue Order Defies Explanation",
+    "name": "v1 Not a crossword, but may lead you to one",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Poor baby, small adoptee (7)",
+    "answer": "ABYSMAL",
+    "fodder": [
+      "baby, small"
+    ],
+    "indicator": [
+      "adoptee"
+    ],
+    "definition": [
+      "Poor"
+    ],
+    "explanation": "bABY SMALl",
+    "name": "v2 Orphan so soon?",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Dream being naked in filthy cage? Quite the plot! (7)",
+    "answer": "ACREAGE",
+    "fodder": [
+      "Dream",
+      "cage"
+    ],
+    "indicator": [
+      "being naked",
+      "in",
+      "filthy"
+    ],
+    "definition": [
+      "Quite the plot"
+    ],
+    "explanation": "(anagram of cage) AC___GE <- dREAm",
+    "name": "v3 More like a nightmare no?",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Evicted couple mid-Guinness. Intoxicated, possibly (1, 5)",
+    "answer": "I GUESS",
+    "fodder": [
+      "Guinness"
+    ],
+    "indicator": [
+      "Evicted couple",
+      "mid",
+      "Intoxicated"
+    ],
+    "definition": [
+      "possibly"
+    ],
+    "explanation": "anagram of GUInnESS",
+    "name": "v4 No winning trophys on the ceremony",
+    "category": "December 12",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|12|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
