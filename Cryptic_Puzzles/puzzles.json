@@ -12498,6 +12498,239 @@
     }
   },
   {
+    "clue": "Unreasonable request to exchange black suits during KGB & CIA operation? (3, 3)",
+    "answer": "BIG ASK",
+    "fodder": [
+      "KGB & CIA"
+    ],
+    "indicator": [
+      "to exchange black suits",
+      "during",
+      "operation"
+    ],
+    "definition": [
+      "Unreasonable request"
+    ],
+    "explanation": "anagram of KBGSIA (replace the c (clubs) with s (spades))",
+    "name": ">1 No outfit change during the mission",
+    "category": "December 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|05|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Breaking news alert! Saint released re 1-down (7)",
+    "answer": "RENEWAL",
+    "fodder": [
+      "news alert",
+      "Saint"
+    ],
+    "indicator": [
+      "Breaking",
+      "released"
+    ],
+    "definition": [
+      "re 1-down"
+    ],
+    "explanation": "anagram of NEWs ALERt",
+    "name": ">2 Scoop of the year (SOTY)",
+    "category": "December 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|05|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Exit row from Heathrow deny wings fell off. They don't believe it? (7)",
+    "answer": "HEATHEN",
+    "fodder": [
+      "row",
+      "Heathrow",
+      "deny"
+    ],
+    "indicator": [
+      "Exit",
+      "from",
+      "wings fell off"
+    ],
+    "definition": [
+      "They don't believe it"
+    ],
+    "explanation": "HEATHrow + dENy",
+    "name": ">3 Not enough credibility",
+    "category": "December 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|05|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Suffered Zero Fahrenheit!? (5)",
+    "answer": "FROZE",
+    "fodder": [
+      "Zero",
+      "Fahrenheit"
+    ],
+    "indicator": [
+      "Suffered"
+    ],
+    "definition": [
+      "Suffered Zero Fahrenheit"
+    ],
+    "explanation": "(fahrenheit) F + ROZE (anagram of zero)",
+    "name": ">4 Not fully clothed? That will happen",
+    "category": "December 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|05|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Ruth takes off uniform after bikini's package delivery (5)",
+    "answer": "BIRTH",
+    "fodder": [
+      "Ruth",
+      "uniform",
+      "bikini"
+    ],
+    "indicator": [
+      "takes off",
+      "after",
+      "package"
+    ],
+    "definition": [
+      "delivery"
+    ],
+    "explanation": "BikinI + RuTH",
+    "name": "v1 Rushing to try it on",
+    "category": "December 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|05|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Wizard's wand defaced during flag-raising (7)",
+    "answer": "GANDALF",
+    "fodder": [
+      "wand",
+      "flag"
+    ],
+    "indicator": [
+      "defaced",
+      "during",
+      "raising"
+    ],
+    "definition": [
+      "Wizard"
+    ],
+    "explanation": "(flag reversed) G___ALF <- wAND",
+    "name": "v2 Wizard War!!",
+    "category": "December 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|05|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Witnessed murder in a forest? (3)",
+    "answer": "SAW",
+    "fodder": [
+      ""
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "Witnessed",
+      "murder in a forest"
+    ],
+    "explanation": "Double definition",
+    "name": "v3 The cabin in the woods is made of wood",
+    "category": "December 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|05|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Styling gel can give a Swift look (6)",
+    "answer": "GLANCE",
+    "fodder": [
+      "gel can"
+    ],
+    "indicator": [
+      "Styling"
+    ],
+    "definition": [
+      "give a Swift look"
+    ],
+    "explanation": "anagram of GEL CAN",
+    "name": "v4 How many Swifty clues are there?",
+    "category": "December 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|05|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "They make TV adaptations of the book, now and then (1, 1, 1)",
+    "answer": "H B O",
+    "fodder": [
+      "the book"
+    ],
+    "indicator": [
+      "now and then"
+    ],
+    "definition": [
+      "They make TV adaptations"
+    ],
+    "explanation": "tHe BoOk",
+    "name": "v5 Not always good ones",
+    "category": "December 5",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|05|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
@@ -30945,5 +31178,110 @@
     "name": "14-So you wasting gasoline, then?",
     "category": "December",
     "group": "Dailys 2026"
+  },
+  {
+    "clue": "Secure after distress! (6)",
+    "answer": "RESCUE",
+    "fodder": [
+      "Secure"
+    ],
+    "indicator": [
+      "after distress"
+    ],
+    "definition": [
+      "Secure after distress"
+    ],
+    "explanation": "anagram of SECURE",
+    "name": "15-complicated protection",
+    "category": "December",
+    "group": "Dailys 2026",
+    "grid": {
+      "id": "dec|15|2026-bonus",
+      "main": true,
+      "r": 8,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Smooth things over with a kiss? (3)",
+    "answer": "WAX",
+    "fodder": [
+      "with",
+      "a",
+      "kiss"
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "Smooth things over"
+    ],
+    "explanation": "(with) W + A + X (kiss)",
+    "name": "15-X1 Nah, use a hammer instead",
+    "category": "December 15",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|15|2026-bonus",
+      "main": false,
+      "r": 0,
+      "c": 3,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Bottle of tequila, whiskey chaser, martini – finally the barman might recommend this! (4)",
+    "answer": "TAXI",
+    "fodder": [
+      "tequila",
+      "whiskey chaser",
+      "martini"
+    ],
+    "indicator": [
+      "Bottle of",
+      "finally"
+    ],
+    "definition": [
+      "the barman might recommend this"
+    ],
+    "explanation": "TequilA + (whiskey's following letter in phonetic alphabet) X + martinI",
+    "name": "15-X2 Too drunk to drive",
+    "category": "December 15",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|15|2026-bonus",
+      "main": false,
+      "r": 2,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Coughing up one year of alimony cleans out divorcees? That’s nuts! (7)",
+    "answer": "ALMONDS",
+    "fodder": [
+      "one year",
+      "alimony",
+      "divorcees"
+    ],
+    "indicator": [
+      "Coughing up",
+      "of",
+      "cleans out"
+    ],
+    "definition": [
+      "That’s nuts"
+    ],
+    "explanation": "ALiMONy + DivorceeS",
+    "name": "15-X3 Crazy divorce",
+    "category": "December 15",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|15|2026-bonus",
+      "main": false,
+      "r": 2,
+      "c": 2,
+      "dir": "down"
+    }
   }
 ]
