@@ -12989,6 +12989,291 @@
     }
   },
   {
+    "clue": "Ecstasy regularly confiscated from bullies by school’s principal (5)",
+    "answer": "BLISS",
+    "fodder": [
+      "bullies",
+      "school"
+    ],
+    "indicator": [
+      "regularly confiscated from",
+      "principal"
+    ],
+    "definition": [
+      "Ecstasy"
+    ],
+    "explanation": "BuLlIeS + School",
+    "name": ">1 Bullies don't deserve happyness",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Shy? Like fish in a pond by the sound of it (3)",
+    "answer": "COY",
+    "fodder": [
+      "fish in a pond"
+    ],
+    "indicator": [
+      "Like",
+      "by the sound of it"
+    ],
+    "definition": [
+      "Shy"
+    ],
+    "explanation": "(fish in a pond) KOI≈",
+    "name": ">2 Shyly swim",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 1,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Mammoth tusk unveiled, then rolled over childless person (5)",
+    "answer": "SUPER",
+    "fodder": [
+      "tusk",
+      "person"
+    ],
+    "indicator": [
+      "unveiled",
+      "then rolled over",
+      "childless"
+    ],
+    "definition": [
+      "Mammoth"
+    ],
+    "explanation": "(reversed tUSk) SU + PERson",
+    "name": ">3 Hunting Elephantidae",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Slice of pizza? Don’t bother (3)",
+    "answer": "ADO",
+    "fodder": [
+      "pizza? Don’t"
+    ],
+    "indicator": [
+      "Slice of"
+    ],
+    "definition": [
+      "bother"
+    ],
+    "explanation": "pizzA DOn't",
+    "name": ">4 Ofc not, it has pinapple on it",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 3,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Nightspot for chicken risotto? Yuck, forget it (5)",
+    "answer": "ROOST",
+    "fodder": [
+      "risotto",
+      "it"
+    ],
+    "indicator": [
+      "Yuck",
+      "forget"
+    ],
+    "definition": [
+      "Nightspot for chicken"
+    ],
+    "explanation": "anagram of RiSOTtO",
+    "name": ">5 Vegan reaction",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "100th hole finally ruining tooth (3)",
+    "answer": "COG",
+    "fodder": [
+      "100th",
+      "hole",
+      "ruining"
+    ],
+    "indicator": [
+      "finally"
+    ],
+    "definition": [
+      "tooth"
+    ],
+    "explanation": "(100 in roman) C + O (hole) + ruininG",
+    "name": ">6 A dentist's salary source",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 5,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Mysterio, Electro and Hobgoblin put heads together, seizing Spider-Man’s first web (4)",
+    "answer": "MESH",
+    "fodder": [
+      "Mysterio, Electro and Hobgoblin",
+      "Spider-Man",
+      "web"
+    ],
+    "indicator": [
+      "put heads together",
+      "seizing",
+      "first"
+    ],
+    "definition": [
+      ""
+    ],
+    "explanation": "Mysterio, Electro and Hobgoblin -> ME_H <- Spider-man",
+    "name": ">7 Spider-man something something home",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 6,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Organic fuel station orbits erratically? (6)",
+    "answer": "BISTRO",
+    "fodder": [
+      "orbits"
+    ],
+    "indicator": [
+      "erratically"
+    ],
+    "definition": [
+      "Organic fuel station"
+    ],
+    "explanation": "anagram of ORBITS",
+    "name": "v1 Erratic circle",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Beg for fairy tales, perhaps? (7)",
+    "answer": "IMPLORE",
+    "fodder": [
+      "fairy",
+      "tales, perhaps"
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "Beg"
+    ],
+    "explanation": "(fairy) IMP + LORE (tales, perhaps)",
+    "name": "v2 A child before sleeping",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Score is playing, characters are missing (7)",
+    "answer": "SCRATCH",
+    "fodder": [
+      "characters",
+      "are"
+    ],
+    "indicator": [
+      "playing",
+      "missing"
+    ],
+    "definition": [
+      "Score"
+    ],
+    "explanation": "anagram of CHarACTeRS",
+    "name": "v3 Never whole again",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "One abandoned corgi adopted by upliftingly progressive human? (6)",
+    "answer": "CYBORG",
+    "fodder": [
+      "One",
+      "corgi",
+      "by"
+    ],
+    "indicator": [
+      "abandoned",
+      "adopted",
+      "upliftingly"
+    ],
+    "definition": [
+      "progressive human"
+    ],
+    "explanation": "C__ORGi <- YB (by reversed)",
+    "name": "v4 Thank god, he got a home :D",
+    "category": "December 19",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|19|2025-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
