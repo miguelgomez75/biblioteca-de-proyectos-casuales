@@ -31826,5 +31826,22 @@
       "c": 2,
       "dir": "down"
     }
+  },
+  {
+    "clue": "Type of knife backstabbing Caesar – ‘Et tu, Brute?’ (6)",
+    "answer": "BUTTER",
+    "fodder": [
+      "Caesar – ‘Et tu, Brute"
+    ],
+    "indicator": [
+      "backstabbing"
+    ],
+    "definition": [
+      "Type of knife"
+    ],
+    "explanation": "eturB UT TE Raseac (reversed caesar et tu, brute)",
+    "name": "16-Backstab the Caesar",
+    "category": "December",
+    "group": "Dailys 2026"
   }
 ]
