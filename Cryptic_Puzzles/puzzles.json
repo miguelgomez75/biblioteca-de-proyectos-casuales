@@ -13274,6 +13274,559 @@
     }
   },
   {
+    "clue": "...",
+    "answer": "JESUS",
+    "fodder": [
+      ""
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "..."
+    ],
+    "explanation": "Leíste el título quiero pensar, sino vaya tramposo :p",
+    "name": ">1 Don't do this clue first (do v4 first if you want to solve this one)",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "No matter which year, nativity actors initially go the wrong way (3)",
+    "answer": "ANY",
+    "fodder": [
+      "year, nativity actors"
+    ],
+    "indicator": [
+      "initially",
+      "go the wrong way"
+    ],
+    "definition": [
+      "No matter which"
+    ],
+    "explanation": "reversed Year Nativity Actors",
+    "name": ">2 With inflation it's to be expected",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "What’s regularly found in pitcher! (3)",
+    "answer": "ICE",
+    "fodder": [
+      "pitcher"
+    ],
+    "indicator": [
+      "regularly found in"
+    ],
+    "definition": [
+      "What’s regularly found in pitcher"
+    ],
+    "explanation": "pItChEr",
+    "name": ">3 Picher frequenter",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 2,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "You’ll get briefly tipsy making Christmas cake (4, 3)",
+    "answer": "YULE LOG",
+    "fodder": [
+      "You’ll get"
+    ],
+    "indicator": [
+      "briefly",
+      "tipsy"
+    ],
+    "definition": [
+      "Christmas cake"
+    ],
+    "explanation": "anagram of YOU'LL GEt",
+    "name": ">4 It must all be perfect!",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Strangely guarded messenger (5)",
+    "answer": "ANGEL",
+    "fodder": [
+      "Strangely"
+    ],
+    "indicator": [
+      "guarded"
+    ],
+    "definition": [
+      "messenger"
+    ],
+    "explanation": "strANGELy",
+    "name": ">5 Big news, big protection",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Jolly with Noël cheer? (3)",
+    "answer": "JOY",
+    "fodder": [
+      "Jolly"
+    ],
+    "indicator": [
+      "with Noël"
+    ],
+    "definition": [
+      "cheer"
+    ],
+    "explanation": "JOllY (no el (no L))",
+    "name": "v1 Christmas Spirit",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Liam’s first to be added to naughty list, even now (5)",
+    "answer": "STILL",
+    "fodder": [
+      "Liam",
+      "list"
+    ],
+    "indicator": [
+      "first",
+      "to be added to",
+      "naughty"
+    ],
+    "definition": [
+      "even now"
+    ],
+    "explanation": "(anagram of list) STIL + Liam",
+    "name": "v2 Reocurring coal",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Rudolf pulled a fast one, dislocating his leg (6)",
+    "answer": "SLEIGH",
+    "fodder": [
+      "his leg"
+    ],
+    "indicator": [
+      "dislocating"
+    ],
+    "definition": [
+      "Rudolf pulled a fast one"
+    ],
+    "explanation": "anagram of HIS LEG",
+    "name": "v3 Caught Red-Nosed",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Wounded by jabs? Use a minor miracle worker! (4, 5)",
+    "answer": "BABY",
+    "fodder": [
+      "by jabs? Use"
+    ],
+    "indicator": [
+      "Wounded"
+    ],
+    "definition": [
+      "a minor miracle worker"
+    ],
+    "explanation": "anagram of BY JABS USE",
+    "name": "v4 First Testament common deus ex machina",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 1,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Unwrapping second present - it’s a vase? (3)",
+    "answer": "URN",
+    "fodder": [
+      "Un",
+      "present"
+    ],
+    "indicator": [
+      "wrapping",
+      "second"
+    ],
+    "definition": [
+      "it’s a vase"
+    ],
+    "explanation": "U_N <- pResent",
+    "name": "v5 S*$%! of a present honestly",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 4,
+      "c": 1,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Elves got rid of carol singers at last, just before the big day (3)",
+    "answer": "EVE",
+    "fodder": [
+      "Elves",
+      "carol singers"
+    ],
+    "indicator": [
+      "got rid of",
+      "at last"
+    ],
+    "definition": [
+      "just before the big day"
+    ],
+    "explanation": "ElVEs",
+    "name": "v6 It's right there... :D",
+    "category": "December 25 (1)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (1)",
+      "main": true,
+      "r": 4,
+      "c": 3,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Children’s idol, busy gazing at stars, only reading 1 in 3 letters (5)",
+    "answer": "SANTA",
+    "fodder": [
+      "busy gazing at stars"
+    ],
+    "indicator": [
+      "only reading 1 in 3 letters"
+    ],
+    "definition": [
+      "Children’s idol"
+    ],
+    "explanation": "buSy gAziNg aT stArs",
+    "name": ">1 Lazing out before xmas",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "1-across discards clothing, excited to sunbathe (3)",
+    "answer": "TAN",
+    "fodder": [
+      "1-across"
+    ],
+    "indicator": [
+      "discards clothing",
+      "excited"
+    ],
+    "definition": [
+      "to sunbathe"
+    ],
+    "explanation": "I can't reveal the answer to the clue mentioned in case you didn't solve it yet but you remove it's outer letters and do an anagram with the 3 middle letters",
+    "name": ">2 Wrong season, pal",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Grandad doing backstroke after opening Christmas swimwear… “That’s tight-fitting!” (3)",
+    "answer": "CAP",
+    "fodder": [
+      "Grandad"
+    ],
+    "indicator": [
+      "doing backstroke",
+      "after",
+      "opening",
+      "Christmas"
+    ],
+    "definition": [
+      "swimwear… “That’s tight-fitting"
+    ],
+    "explanation": "Christmas + AP (reversed pa (grandad))",
+    "name": ">3 Why are we talking about swimwear in the christmas special?",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 2,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Prancer and Vixen lunched on vegetables initially, followed by a festive dessert (7)",
+    "answer": "PAVLOVA",
+    "fodder": [
+      "Prancer and Vixen lunched on vegetables",
+      "a"
+    ],
+    "indicator": [
+      "initially",
+      "followed by"
+    ],
+    "definition": [
+      "festive dessert"
+    ],
+    "explanation": "Prancer And Vixen Lunched On Vegetables + A",
+    "name": ">4 Thief reindeers",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Function of mystery app: turning on and off (5)",
+    "answer": "PARTY",
+    "fodder": [
+      "mystery app"
+    ],
+    "indicator": [
+      "turning",
+      "on and off"
+    ],
+    "definition": [
+      "Function"
+    ],
+    "explanation": "reversed mYsTeRy ApP",
+    "name": ">5 Weird flex, but ok",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "From the east, trio of men used guiding light? (3)",
+    "answer": "SUN",
+    "fodder": [
+      "men used"
+    ],
+    "indicator": [
+      "From the east",
+      "trio of"
+    ],
+    "definition": [
+      "guiding light"
+    ],
+    "explanation": "reversed meN USed",
+    "name": "v1 Three Mage Kings",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Duos leading nativity and Christmas band - it’s rather corny and cheesy (5)",
+    "answer": "NACHO",
+    "fodder": [
+      "band",
+      "nativity",
+      "Christmas"
+    ],
+    "indicator": [
+      "Duos leading",
+      "and"
+    ],
+    "definition": [
+      "it’s rather corny and cheesy"
+    ],
+    "explanation": "NAtivity + CHristmas + O (band)",
+    "name": "v2 What are we comparing?",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Charm of a quiet bell sound (6)",
+    "answer": "APPEAL",
+    "fodder": [
+      "a",
+      "quiet",
+      "bell sound"
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "Charm"
+    ],
+    "explanation": "A + (quiet in piano) P + PEAL (bell sound)",
+    "name": "v3 Jolly Jingle",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "“Arrest Saint Nick!” - chief cop (4)",
+    "answer": "STOP",
+    "fodder": [
+      "Saint",
+      "cop"
+    ],
+    "indicator": [
+      "Nick",
+      "chief"
+    ],
+    "definition": [
+      "Arrest"
+    ],
+    "explanation": "(saint) ST + cOP",
+    "name": "v4 Santa: break and enter specialist",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 1,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Saint Nick, Father Christmas, perhaps, with parcel from Jakarta (1, 1, 1)",
+    "answer": "A K A",
+    "fodder": [
+      "Jakarta"
+    ],
+    "indicator": [
+      "parcel from"
+    ],
+    "definition": [
+      "Saint Nick, Father Christmas, perhaps"
+    ],
+    "explanation": "jAKArta",
+    "name": "v5 Several properties under many names, all on the poles",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 4,
+      "c": 1,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Ways to avoid tinsel going up in flames (3)",
+    "answer": "LIT",
+    "fodder": [
+      "tinsel"
+    ],
+    "indicator": [
+      "Ways to avoid",
+      "going up"
+    ],
+    "definition": [
+      "in flames"
+    ],
+    "explanation": "reversed TInseL",
+    "name": "v6 Flammable Holidays",
+    "category": "December 25 (2)",
+    "group": "Minis 2025",
+    "grid": {
+      "id": "dec|25|2025-mini (2)",
+      "main": true,
+      "r": 4,
+      "c": 3,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
