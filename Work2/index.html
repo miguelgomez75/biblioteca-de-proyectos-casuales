@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>panel::hub — Generador de informes</title>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0c10;--surface:#13131a;--surface-2:#1c1c26;--border:#25253a;--border-2:#40405a;--text:#e2e2f0;--text-2:#8080a0;--text-3:#454560;--accent:#e8a030;--accent-dim:#271d08;--good:#7cc98a;--good-dim:#132a17;--bad:#f87171;--bad-dim:#2a1212;--font-ui:'Inter',system-ui,sans-serif;--font-mono:'IBM Plex Mono',monospace;--radius:10px;--radius-lg:16px;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--text);font-family:var(--font-ui);min-height:100dvh;padding:2rem 1rem 3rem}
+.logo{font:600 1.9rem var(--font-mono);letter-spacing:-.03em;text-align:center}.logo span{color:var(--accent)}
+.tagline{font-size:12.5px;color:var(--text-3);margin-top:4px;letter-spacing:.06em;text-transform:uppercase;text-align:center}
+header{margin-bottom:1.6rem}
+.shell{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:1rem;align-items:start}
+.shell>*{min-width:0}
+@media(max-width:900px){.shell{grid-template-columns:1fr}}
+.col{display:flex;flex-direction:column;gap:1rem}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:1.3rem}
+.section-title{font:11px var(--font-mono);letter-spacing:.07em;text-transform:uppercase;color:var(--text-3);margin-bottom:.9rem;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+label{font:11px var(--font-mono);letter-spacing:.05em;text-transform:uppercase;color:var(--text-3);display:block;margin-bottom:5px}
+input[type=text],input[type=date],textarea{background:var(--bg);border:1px solid var(--border);border-radius:8px;color:var(--text);font:13px var(--font-mono);padding:9px 11px;outline:none;width:100%}
+textarea{font:13px/1.55 var(--font-ui);resize:vertical;min-height:84px}
+input:focus,textarea:focus{border-color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input:focus-visible,textarea:focus-visible{outline:none}
+.btn{background:var(--surface-2);border:1px solid var(--border);color:var(--text);border-radius:var(--radius);padding:9px 14px;font:500 13px var(--font-ui);cursor:pointer;transition:border-color .15s,transform .08s;white-space:nowrap}
+.btn:hover{border-color:var(--border-2)}.btn:active{transform:scale(.97)}
+.btn.go{background:var(--accent);border-color:var(--accent);color:#000;font-weight:600}
+.btn.sm{padding:6px 11px;font-size:12px}
+.btn.del:hover{border-color:var(--bad);color:var(--bad)}
+.hint{font:11.5px/1.55 var(--font-mono);color:var(--text-3);margin-top:.7rem}
+.field{margin-bottom:.9rem}.field:last-child{margin-bottom:0}
+.row{display:flex;gap:8px;align-items:center}
+.row>input{flex:1}
+
+/* título del informe */
+.title-grid{display:grid;grid-template-columns:1fr 170px;gap:.7rem}
+@media(max-width:520px){.title-grid{grid-template-columns:1fr}}
+
+/* involucrados */
+.person{background:var(--surface-2);border:1px solid var(--border);border-radius:var(--radius);padding:.9rem;margin-top:.8rem}
+.person-head{display:flex;gap:8px;align-items:center;margin-bottom:.8rem}
+.person-head input{flex:1;font:600 14px var(--font-ui);background:var(--bg)}
+.modes{display:flex;gap:6px;margin-bottom:.8rem}
+.modes button{background:var(--surface-2);border:1px solid var(--border);color:var(--text-2);border-radius:20px;padding:5px 12px;font:12px var(--font-ui);cursor:pointer}
+.modes button.on{background:var(--accent-dim);border-color:var(--accent);color:var(--accent);font-weight:600}
+.task{border-left:2px solid var(--border-2);padding-left:.8rem;margin-bottom:.8rem}
+.task:focus-within{border-left-color:var(--accent)}
+.task .row{margin-bottom:6px}
+.task input{font:500 13px var(--font-ui)}
+.task textarea{min-height:60px}
+.empty-hint{font:12.5px var(--font-ui);color:var(--text-3);padding:.8rem 0;text-align:center}
+
+/* vista previa */
+.preview{background:var(--bg);border:1px solid var(--border);border-radius:10px;padding:1.2rem 1.3rem;max-height:calc(100dvh - 12rem);min-height:200px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--border) transparent}
+.preview h2{font:600 1.15rem/1.35 var(--font-ui);margin-bottom:1.1rem;letter-spacing:-.01em;word-break:break-word}
+.preview h3{font:600 .95rem var(--font-mono);color:var(--accent);margin:1.2rem 0 .5rem;padding-bottom:.35rem;border-bottom:1px solid var(--border)}
+.preview h4{font:600 .9rem var(--font-ui);margin:.8rem 0 .2rem}
+.preview p{font:13.5px/1.6 var(--font-ui);color:var(--text-2);white-space:pre-wrap;word-break:break-word}
+.preview .none{color:var(--text-3);font-style:italic}
+.copy-ok{border-color:var(--good)!important;color:var(--good)!important}
+@media(min-width:901px){#col-out{position:sticky;top:1rem}}
+.btn-row{display:flex;flex-wrap:wrap;gap:8px}
+.btn:disabled{opacity:.4;cursor:default}
+.set-info{font:12px/1.5 var(--font-mono);color:var(--text-2);margin-bottom:.8rem}
+.set-info.ok{color:var(--good)}
+@media print{
+  @page{margin:18mm}
+  header,#col-in,.section-title,.hint{display:none!important}
+  html,body{height:auto;background:#fff!important;color:#000!important;padding:0}
+  .shell{display:block;max-width:none}
+  #col-out{position:static}
+  .card{background:none;border:0;padding:0}
+  .preview{max-height:none;overflow:visible;background:none;border:0;padding:0;color:#000}
+  .preview h2{color:#000;font-size:20pt;margin-bottom:14pt}
+  .preview h3{color:#8a5a00;border-bottom:1px solid #bbb;break-after:avoid;font-size:12pt}
+  .preview h4{color:#000;break-after:avoid;font-size:11pt}
+  .preview p{color:#222;font-size:10.5pt}
+  .preview .none{color:#777}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<!-- bc-theme --><script src="../theme.js"></script>
+</head>
+<body>
+<header>
+  <div class="logo">panel<span>::</span>hub</div>
+  <div class="tagline">Generador de informes</div>
+</header>
+
+<div class="shell">
+  <div class="col" id="col-in">
+    <div class="card">
+      <div class="section-title"><span>Título</span></div>
+      <div class="title-grid">
+        <div class="field"><label for="label">Texto del título</label><input type="text" id="label" placeholder="Informe labores del día:"></div>
+        <div class="field"><label for="date">Fecha</label><input type="date" id="date"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="section-title"><span>Involucrados</span></div>
+      <div class="row">
+        <input type="text" id="new-name" placeholder="Nombre del involucrado…" aria-label="Nombre del involucrado">
+        <button class="btn go" id="add-person">Añadir</button>
+      </div>
+      <div id="people"></div>
+    </div>
+
+    <div class="card">
+      <div class="section-title"><span>Ajustes</span></div>
+      <div class="set-info" id="set-info"></div>
+      <div class="btn-row">
+        <button class="btn sm go" id="set-save">Guardar ajustes actuales</button>
+        <button class="btn sm" id="set-load">Restaurar ajustes</button>
+        <button class="btn sm" id="set-export">Exportar archivo</button>
+        <button class="btn sm" id="set-import">Importar archivo</button>
+        <input type="file" id="set-file" accept=".json,application/json" hidden>
+      </div>
+      <div class="hint">Los ajustes son el texto del título y la lista de involucrados con su modo. «Restaurar» sustituye la lista actual y vacía los contenidos. El archivo sirve para llevarlos a otro navegador u ordenador.</div>
+    </div>
+  </div>
+
+  <div class="col" id="col-out">
+    <div class="card">
+      <div class="section-title">
+        <span>Informe</span>
+        <span class="row">
+          <button class="btn sm" id="reset" title="Vacía los contenidos y pone la fecha de hoy, manteniendo la lista de involucrados">Nuevo día</button>
+          <button class="btn sm" id="pdf">Exportar PDF</button>
+          <button class="btn sm go" id="copy">Copiar texto</button>
+        </span>
+      </div>
+      <div class="preview" id="preview"></div>
+      <div class="hint">Se guarda solo en este navegador. En «Exportar PDF» elige «Guardar como PDF» como destino.</div>
+    </div>
+  </div>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const KEY = 'informe-gen-v1';
+const uid = () => Math.random().toString(36).slice(2, 9);
+const today = () => { const d = new Date(); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const newTask = () => ({ t: '', d: '' });
+
+const hadState = !!localStorage.getItem(KEY);
+let S = { label: 'Informe labores del día: ', date: today(), people: [] };
+try { const r = JSON.parse(localStorage.getItem(KEY)); if (r && Array.isArray(r.people)) S = Object.assign(S, r); } catch (e) {}
+if (!S.date) S.date = today();
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+
+const fmtDate = iso => { const m = /^(\d{4})-(\d\d)-(\d\d)$/.exec(iso || ''); return m ? m[3] + '/' + m[2] + '/' + m[1] : '(sin fecha)'; };
+const titleText = () => { const l = S.label.replace(/\s+$/, ''); return (l ? l + ' ' : '') + fmtDate(S.date); };
+
+/* contenido útil de cada involucrado (ignora tareas vacías) */
+function content(p) {
+  if (p.mode === 'free') return { free: (p.free || '').trim(), tasks: [] };
+  return { free: '', tasks: (p.tasks || []).filter(x => x.t.trim() || x.d.trim()) };
+}
+
+function buildText() {
+  const out = [titleText()];
+  S.people.forEach(p => {
+    const c = content(p);
+    out.push('', (p.name.trim() || '(sin nombre)'));
+    if (c.free) out.push(c.free);
+    c.tasks.forEach((x, i) => {
+      if (x.t.trim()) out.push(x.t.trim());
+      if (x.d.trim()) out.push(x.d.trim());
+      if (i < c.tasks.length - 1) out.push('');
+    });
+  });
+  return out.join('\n');
+}
+
+function renderPreview() {
+  let h = '<h2>' + esc(titleText()) + '</h2>';
+  if (!S.people.length) h += '<p class="none">Añade involucrados para ver el informe.</p>';
+  S.people.forEach(p => {
+    const c = content(p);
+    h += '<h3>' + esc(p.name.trim() || '(sin nombre)') + '</h3>';
+    if (!c.free && !c.tasks.length) h += '<p class="none">Sin contenido.</p>';
+    if (c.free) h += '<p>' + esc(c.free) + '</p>';
+    c.tasks.forEach(x => {
+      if (x.t.trim()) h += '<h4>' + esc(x.t.trim()) + '</h4>';
+      if (x.d.trim()) h += '<p>' + esc(x.d.trim()) + '</p>';
+    });
+  });
+  $('#preview').innerHTML = h;
+}
+
+function renderPeople() {
+  const box = $('#people');
+  if (!S.people.length) { box.innerHTML = '<div class="empty-hint">Escribe un nombre y pulsa «Añadir» para crear su apartado.</div>'; return; }
+  box.innerHTML = S.people.map(p => {
+    const tasks = p.mode === 'free'
+      ? '<textarea data-f="free" placeholder="Describe lo que hizo…" aria-label="Descripción">' + esc(p.free || '') + '</textarea>'
+      : (p.tasks.map((x, i) =>
+          '<div class="task" data-k="' + i + '"><div class="row">' +
+          '<input type="text" data-f="t" placeholder="Tarea ' + (i + 1) + '" value="' + esc(x.t) + '" aria-label="Título de la tarea">' +
+          '<button class="btn sm del" data-act="del-task" title="Quitar tarea" aria-label="Quitar tarea">✕</button></div>' +
+          '<textarea data-f="d" placeholder="Descripción…" aria-label="Descripción de la tarea">' + esc(x.d) + '</textarea></div>').join('') +
+        '<button class="btn sm" data-act="add-task">+ tarea</button>');
+    return '<div class="person" data-p="' + p.id + '">' +
+      '<div class="person-head"><input type="text" data-f="name" value="' + esc(p.name) + '" placeholder="Nombre" aria-label="Nombre">' +
+      '<button class="btn sm del" data-act="del-person" title="Quitar involucrado">Quitar</button></div>' +
+      '<div class="modes"><button data-act="mode-tasks" class="' + (p.mode !== 'free' ? 'on' : '') + '">Por tareas</button>' +
+      '<button data-act="mode-free" class="' + (p.mode === 'free' ? 'on' : '') + '">Texto libre</button></div>' + tasks + '</div>';
+  }).join('');
+}
+
+const refresh = () => { renderPeople(); renderPreview(); save(); };
+
+/* título */
+$('#label').value = S.label;
+$('#date').value = S.date;
+$('#label').addEventListener('input', e => { S.label = e.target.value; renderPreview(); save(); });
+$('#date').addEventListener('input', e => { S.date = e.target.value; renderPreview(); save(); });
+
+/* añadir involucrado */
+function addPerson() {
+  const inp = $('#new-name'), name = inp.value.trim();
+  if (!name) { inp.focus(); return; }
+  S.people.push({ id: uid(), name, mode: 'tasks', tasks: [newTask()], free: '' });
+  inp.value = '';
+  refresh();
+  inp.focus();
+}
+$('#add-person').addEventListener('click', addPerson);
+$('#new-name').addEventListener('keydown', e => { if (e.key === 'Enter') addPerson(); });
+
+/* edición dentro de cada involucrado (delegación de eventos) */
+const people = $('#people');
+const getP = el => { const c = el.closest('.person'); return c && S.people.find(p => p.id === c.dataset.p); };
+
+people.addEventListener('input', e => {
+  const p = getP(e.target), f = e.target.dataset.f;
+  if (!p || !f) return;
+  if (f === 'name') p.name = e.target.value;
+  else if (f === 'free') p.free = e.target.value;
+  else { const k = +e.target.closest('.task').dataset.k; p.tasks[k][f] = e.target.value; }
+  renderPreview(); save();
+});
+
+people.addEventListener('click', e => {
+  const b = e.target.closest('[data-act]');
+  const p = b && getP(b);
+  if (!p) return;
+  const act = b.dataset.act;
+  if (act === 'del-person') S.people = S.people.filter(x => x !== p);
+  else if (act === 'mode-tasks') p.mode = 'tasks';
+  else if (act === 'mode-free') p.mode = 'free';
+  else if (act === 'add-task') p.tasks.push(newTask());
+  else if (act === 'del-task') { p.tasks.splice(+b.closest('.task').dataset.k, 1); if (!p.tasks.length) p.tasks.push(newTask()); }
+  refresh();
+  if (act === 'add-task' || act === 'mode-free' || act === 'mode-tasks') {
+    const el = people.querySelector('[data-p="' + p.id + '"]');
+    const target = act === 'add-task' ? el.querySelector('.task:last-of-type input') : el.querySelector('textarea, .task input');
+    if (target) target.focus();
+  }
+});
+
+/* copiar y reiniciar */
+$('#copy').addEventListener('click', async e => {
+  const btn = e.currentTarget, text = buildText();
+  try { await navigator.clipboard.writeText(text); }
+  catch (err) {
+    const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select();
+    try { document.execCommand('copy'); } catch (e2) {} ta.remove();
+  }
+  btn.textContent = 'Copiado ✓'; btn.classList.add('copy-ok');
+  setTimeout(() => { btn.textContent = 'Copiar texto'; btn.classList.remove('copy-ok'); }, 1400);
+});
+
+$('#reset').addEventListener('click', () => {
+  S.date = today(); $('#date').value = S.date;
+  S.people.forEach(p => { p.tasks = [newTask()]; p.free = ''; });
+  refresh();
+});
+
+/* ajustes guardados */
+const SKEY = 'informe-gen-ajustes-v1';
+const getSettings = () => { try { const c = JSON.parse(localStorage.getItem(SKEY)); return c && Array.isArray(c.people) ? c : null; } catch (e) { return null; } };
+const snapshot = () => ({ label: S.label, people: S.people.map(p => ({ name: p.name, mode: p.mode === 'free' ? 'free' : 'tasks' })) });
+function applySettings(cfg) {
+  if (typeof cfg.label === 'string') S.label = cfg.label;
+  S.people = cfg.people.map(p => ({ id: uid(), name: String(p.name || ''), mode: p.mode === 'free' ? 'free' : 'tasks', tasks: [newTask()], free: '' }));
+  $('#label').value = S.label;
+  refresh();
+}
+function settingsInfo(msg) {
+  const c = getSettings(), el = $('#set-info');
+  el.textContent = msg || (c ? 'Ajustes guardados: ' + c.people.length + ' involucrado' + (c.people.length === 1 ? '' : 's') + '.' : 'Aún no hay ajustes guardados.');
+  el.classList.toggle('ok', !!msg);
+  $('#set-load').disabled = !c;
+  if (msg) setTimeout(() => settingsInfo(), 1800);
+}
+$('#set-save').addEventListener('click', () => {
+  try { localStorage.setItem(SKEY, JSON.stringify(snapshot())); settingsInfo('Ajustes guardados ✓'); }
+  catch (e) { settingsInfo('No se pudo guardar en este navegador.'); }
+});
+$('#set-load').addEventListener('click', () => { const c = getSettings(); if (c) { applySettings(c); settingsInfo('Ajustes restaurados ✓'); } });
+$('#set-export').addEventListener('click', () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(snapshot(), null, 2)], { type: 'application/json' }));
+  a.download = 'ajustes-informe.json';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+$('#set-import').addEventListener('click', () => $('#set-file').click());
+$('#set-file').addEventListener('change', e => {
+  const f = e.target.files[0]; e.target.value = '';
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const c = JSON.parse(r.result);
+      if (!c || !Array.isArray(c.people)) throw 0;
+      applySettings(c);
+      try { localStorage.setItem(SKEY, JSON.stringify(snapshot())); } catch (e2) {}
+      settingsInfo('Ajustes importados ✓');
+    } catch (err) { settingsInfo('El archivo no es válido.'); }
+  };
+  r.readAsText(f);
+});
+
+/* PDF: se usa el diálogo de impresión del navegador («Guardar como PDF») */
+let oldTitle = document.title;
+$('#pdf').addEventListener('click', () => window.print());
+window.addEventListener('beforeprint', () => { oldTitle = document.title; document.title = titleText().replace(/:/g, '').replace(/\//g, '-'); });
+window.addEventListener('afterprint', () => { document.title = oldTitle; });
+
+if (!hadState) { const c = getSettings(); if (c) applySettings(c); }
+settingsInfo();
+refresh();
+</script>
+</body>
+</html>
