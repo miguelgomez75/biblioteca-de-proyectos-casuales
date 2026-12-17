@@ -13827,6 +13827,214 @@
     }
   },
   {
+    "clue": "Funny feelings for Kay, walking away from hunk with shirtless chest (7)",
+    "answer": "HUNCHES",
+    "fodder": [
+      "Kay",
+      "hunk",
+      "chest"
+    ],
+    "indicator": [
+      "walking away from",
+      "shirtless"
+    ],
+    "definition": [
+      "Funny feelings"
+    ],
+    "explanation": "HUNk + CHESt",
+    "name": ">1 Uhh man boobies",
+    "category": "January 2",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|02|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Underpaid athlete’s broken promise (4, 3)",
+    "answer": "SEMI PRO",
+    "fodder": [
+      "promise"
+    ],
+    "indicator": [
+      "broken"
+    ],
+    "definition": [
+      "Underpaid athlete"
+    ],
+    "explanation": "anagram of PROMISE",
+    "name": ">2 Promises don't mind money",
+    "category": "January 2",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|02|2026-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "“I want out of the French tango” - Principal Milonguero, with pride (3, 2, 2)",
+    "answer": "LET ME GO",
+    "fodder": [
+      "the",
+      "tango",
+      "Milonguero",
+      "pride"
+    ],
+    "indicator": [
+      "French",
+      "Principal"
+    ],
+    "definition": [
+      "I want out"
+    ],
+    "explanation": "(french the) LE + T (tango in phonetic) + Milonguero + EGO (pride)",
+    "name": ">3 Open the Noor",
+    "category": "January 2",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|02|2026-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "They might crack 5993*180 on a calculator? (4)",
+    "answer": "EGGS",
+    "fodder": [
+      "5993"
+    ],
+    "indicator": [
+      "*180 on a calculator"
+    ],
+    "definition": [
+      "They might crack"
+    ],
+    "explanation": "write 5993 on a calculator and flip it vertically, you'll see the answer",
+    "name": ">4 Just press = bro, it's not that deep",
+    "category": "January 2",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|02|2026-mini",
+      "main": true,
+      "r": 6,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Deputy sheriff says “You, stupid, let’s move it along!” (6)",
+    "answer": "HUSTLE",
+    "fodder": [
+      "sheriff",
+      "You",
+      "let’s"
+    ],
+    "indicator": [
+      "Deputy",
+      "says",
+      "stupid"
+    ],
+    "definition": [
+      "move it along"
+    ],
+    "explanation": "sHeriff + U (≈you) + STLE (anagram of lets)",
+    "name": "v1 Rude sheriff",
+    "category": "January 2",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|02|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Gateman picked up ID badge (4, 3)",
+    "answer": "NAME TAG",
+    "fodder": [
+      "Gateman"
+    ],
+    "indicator": [
+      "picked up"
+    ],
+    "definition": [
+      "ID badge"
+    ],
+    "explanation": "reversed GATEMAN",
+    "name": "v2 Pick it up, Pick it up",
+    "category": "January 2",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|02|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Helps a cryptic beginner to solve without a clue (7)",
+    "answer": "HAPLESS",
+    "fodder": [
+      "Helps a",
+      "solve"
+    ],
+    "indicator": [
+      "cryptic",
+      "beginner to"
+    ],
+    "definition": [
+      "without a clue"
+    ],
+    "explanation": "(anagram of helps a) HAPLES + Solve",
+    "name": "v3 Hint uses human hint",
+    "category": "January 2",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|02|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Start to spin proton right-left-right (4, 2)",
+    "answer": "SPOT ON",
+    "fodder": [
+      "spin",
+      "proton",
+      "right"
+    ],
+    "indicator": [
+      "Start to",
+      "left"
+    ],
+    "definition": [
+      "right"
+    ],
+    "explanation": "Spin + PrOTON",
+    "name": "v4 Alternating spins",
+    "category": "January 2",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|02|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
@@ -32394,6 +32602,25 @@
     ],
     "explanation": "eturB UT TE Raseac (reversed caesar et tu, brute)",
     "name": "16-Backstab the Caesar",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Distraction leads to deadline elapsing and boy’s grade worsening? (5)",
+    "answer": "DECOY",
+    "fodder": [
+      "deadline elapsing",
+      "boy"
+    ],
+    "indicator": [
+      "leads to",
+      "grade worsening"
+    ],
+    "definition": [
+      "Distraction"
+    ],
+    "explanation": "Deadline Elapsing + boy -> COY",
+    "name": "17-Procrastination consequences",
     "category": "December",
     "group": "Dailys 2026"
   }
