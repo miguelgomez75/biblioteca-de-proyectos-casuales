@@ -14035,6 +14035,239 @@
     }
   },
   {
+    "clue": "Pair during dinner steps back and adjusts the lighting (6)",
+    "answer": "DIMMER",
+    "fodder": [
+      "dinner"
+    ],
+    "indicator": [
+      "Pair during",
+      "steps back"
+    ],
+    "definition": [
+      "adjusts the lighting"
+    ],
+    "explanation": "diNNer -> diMMer",
+    "name": ">1 Ambient light = romantic date",
+    "category": "January 9",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|09|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Absent-mindedly inspecting arrow-heads (1, 1, 1)",
+    "answer": "M I A",
+    "fodder": [
+      "mindedly inspecting arrow"
+    ],
+    "indicator": [
+      "heads"
+    ],
+    "definition": [
+      "Absent"
+    ],
+    "explanation": "Mindedly Inspecting Arrow",
+    "name": ">2 Foolishly fooling around arrows",
+    "category": "January 9",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|09|2026-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Idiot back to sauna, sitting in 360º Fahrenheit (3)",
+    "answer": "OAF",
+    "fodder": [
+      "sauna",
+      "360º",
+      "Fahrenheit"
+    ],
+    "indicator": [
+      "back to",
+      "sitting in"
+    ],
+    "definition": [
+      "Idiot"
+    ],
+    "explanation": "(360º) O_F (fahrenheit) <- saunA",
+    "name": ">3 Another fool clue, this time about a steamy one",
+    "category": "January 9",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|09|2026-mini",
+      "main": true,
+      "r": 2,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Opening liquor (if I celebrate privately) (7)",
+    "answer": "ORIFICE",
+    "fodder": [
+      "liquor (if I celebrate"
+    ],
+    "indicator": [
+      "privately"
+    ],
+    "definition": [
+      "Opening"
+    ],
+    "explanation": "liquOR IF I CElebrate",
+    "name": ">4 No sharing",
+    "category": "January 9",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|09|2026-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Rash heals unevenly with epidermal therapy (5)",
+    "answer": "HASTY",
+    "fodder": [
+      "heals",
+      "therapy"
+    ],
+    "indicator": [
+      "unevenly",
+      "epidermal"
+    ],
+    "definition": [
+      "Rash"
+    ],
+    "explanation": "HeAlS + TherapY",
+    "name": ">5 Nice inmune system",
+    "category": "January 9",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|09|2026-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Right-leaning characters are so put out by socialist reform (7)",
+    "answer": "ITALICS",
+    "fodder": [
+      "so",
+      "socialist"
+    ],
+    "indicator": [
+      "put out",
+      "reform"
+    ],
+    "definition": [
+      "Right-leaning characters"
+    ],
+    "explanation": "anagram of soCIALIST",
+    "name": "v1 Political leaning",
+    "category": "January 9",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|09|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Texted “I love you” after doomscrolling glumly (7)",
+    "answer": "MOODILY",
+    "fodder": [
+      "I love you",
+      "doom"
+    ],
+    "indicator": [
+      "Texted",
+      "after",
+      "scrolling"
+    ],
+    "definition": [
+      "glumly"
+    ],
+    "explanation": "(reversed doom) MOOD + ILY (I love you abreviated as in texting)",
+    "name": "v2 Waste of time on Social media",
+    "category": "January 9",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|09|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Searches “trim selfie” uploads under Most Recent folder (6)",
+    "answer": "RIFLES",
+    "fodder": [
+      "selfie",
+      "folder"
+    ],
+    "indicator": [
+      "trim",
+      "uploads",
+      "under",
+      "Most Recent"
+    ],
+    "definition": [
+      "Searches"
+    ],
+    "explanation": "foldeR + IFLES (reversed selfi (trimmed selfie))",
+    "name": "v3 Searching for a selfie that doesn't exist (in the gallery don't look right)",
+    "category": "January 9",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|09|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Charming globe transfixes swarming moths (6)",
+    "answer": "SMOOTH",
+    "fodder": [
+      "globe",
+      "moths"
+    ],
+    "indicator": [
+      "transfixes",
+      "swarming"
+    ],
+    "definition": [
+      "Charming"
+    ],
+    "explanation": "(anagram of moths) SMO_TH <- O (globe)",
+    "name": "v4 Light? Light, LIGHT?!",
+    "category": "January 9",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|09|2026-mini",
+      "main": true,
+      "r": 1,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
@@ -32621,6 +32854,25 @@
     ],
     "explanation": "Deadline Elapsing + boy -> COY",
     "name": "17-Procrastination consequences",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Blushing woman’s engagement jewellery is a distraction (3, 7)",
+    "answer": "RED HERRING",
+    "fodder": [
+      "Blushing",
+      "woman",
+      "engagement jewellery"
+    ],
+    "indicator": [
+      ""
+    ],
+    "definition": [
+      "is a distraction"
+    ],
+    "explanation": "(blushing) RED + HER (woman) + RING (engagement jewellery)",
+    "name": "18-Uhh, he cheated",
     "category": "December",
     "group": "Dailys 2026"
   }
