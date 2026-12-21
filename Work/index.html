@@ -920,7 +920,11 @@ async function parseDocxQuestions(buf) {
         }
       }
     }
-    if (it.kind === 'p' && it.text && !it.np && (RX_CHAPTER.test(it.text) || RX_HEADING_STYLE.test(it.style || ''))) {
+    // Pie de página colado en el cuerpo («© Tous droits réservés»…): no es contenido, se descarta sin más
+    if (it.kind === 'p' && it.text && !it.np && /^\s*©/.test(it.text)) continue;
+    // Una marca CORRECTA/INCORRECTA o un VRAI/FAUX nunca es un título de capítulo, aunque Word le haya puesto estilo «Título 1»
+    const isMarkPara = it.kind === 'p' && !!it.text && (RX_MARK.test(it.text) || RX_VF_ONLY.test(it.text));
+    if (it.kind === 'p' && it.text && !it.np && !isMarkPara && (RX_CHAPTER.test(it.text) || RX_HEADING_STYLE.test(it.style || ''))) {
       blockNotes.push({ text: it.text, before: (cur ? cur.shown : last) + 1, chapter: true });   // se aplica a la pregunta siguiente
       continue;
     }
