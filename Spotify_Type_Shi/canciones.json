@@ -21134,10 +21134,17 @@
   },
   {
     "OST": "OST de Hollow Knight: Silksong",
-    "Title": "Plasmalax",
+    "Title": "Lifeblood",
     "URL": "https://www.youtube.com/watch?v=TNTKBy5jc_s",
     "Color": "#1c8263",
     "remix": false
+  },
+  {
+    "OST": "OST de Hollow Knight: Silksong",
+    "Title": "Lifeblood",
+    "URL": "https://www.youtube.com/watch?v=iKN8dIU_-qw",
+    "Color": "#1c8263",
+    "remix": true
   },
   {
     "OST": "OST de Hollow Knight: Silksong",
@@ -21187,6 +21194,13 @@
     "URL": "https://www.youtube.com/watch?v=PFewYOR9uEs",
     "Color": "#1c8263",
     "remix": false
+  },
+  {
+    "OST": "OST de Hollow Knight: Silksong",
+    "Title": "Pharloom Bay",
+    "URL": "https://www.youtube.com/watch?v=Rmjsw_nfbjw&pp=0gcJCeIIAYcqIYzv",
+    "Color": "#1c8263",
+    "remix": true
   },
   {
     "OST": "OST de Hollow Knight: Silksong",
