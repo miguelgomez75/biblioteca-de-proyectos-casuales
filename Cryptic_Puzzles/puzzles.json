@@ -32875,5 +32875,120 @@
     "name": "18-Uhh, he cheated",
     "category": "December",
     "group": "Dailys 2026"
+  },
+  {
+    "clue": "“Jeez!” exclaimed after spine finally cracked in morning routine? (3)",
+    "answer": "EGG",
+    "fodder": [
+      "Jeez",
+      "spine"
+    ],
+    "indicator": [
+      "exclaimed",
+      "after",
+      "finally"
+    ],
+    "definition": [
+      "cracked in morning routine"
+    ],
+    "explanation": "spinE + GG ('g's (≈jeez)",
+    "name": "19-Bad Burpee",
+    "category": "December",
+    "group": "Dailys 2026",
+    "grid": {
+      "id": "dec|19|2026-bonus",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "What faces in quiet pond do! (7)",
+    "answer": "REFLECT",
+    "fodder": [
+      ""
+    ],
+    "indicator": [
+      "What faces in quiet pond do"
+    ],
+    "definition": [
+      "What faces in quiet pond do"
+    ],
+    "explanation": "q | p (as you can see, lowercase p is a reflection of lowercase q, so they REFLECT)",
+    "name": "19-X1 Apart from drinking/fishing",
+    "category": "December 19",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|19|2026-bonus",
+      "main": false,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Stable job? New Ferrari! (7)",
+    "answer": "FARRIER",
+    "fodder": [
+      "Ferrari"
+    ],
+    "indicator": [
+      "New"
+    ],
+    "definition": [
+      "Stable job"
+    ],
+    "explanation": "anagram of FERRARI",
+    "name": "19-X2 Of course that's the first thing you buy...",
+    "category": "December 19",
+    "group": "Bonus Clues 2026",
+    "grid": {
+      "id": "dec|19|2026-bonus",
+      "main": false,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Silver lining of Oedipus complex? No, nothing (6)",
+    "answer": "UPSIDE",
+    "fodder": [
+      "Oedipus",
+      "nothing"
+    ],
+    "indicator": [
+      "complex",
+      "No"
+    ],
+    "definition": [
+      "Silver lining"
+    ],
+    "explanation": "anagram of oEDIPUS",
+    "name": "20-Reverse Grooming Blood-related (RGB)",
+    "category": "December",
+    "group": "Dailys 2026"
+  },
+  {
+    "clue": "Perplexed by inconclusive study about mass, power, and energy (7)",
+    "answer": "STUMPED",
+    "fodder": [
+      "study",
+      "mass",
+      "power",
+      "energy"
+    ],
+    "indicator": [
+      "inconclusive",
+      "about"
+    ],
+    "definition": [
+      "Perplexed"
+    ],
+    "explanation": "STU___Dy <- MPE (the abreviated form of mass, power, and energy in formulas)",
+    "name": "21-Surprising study",
+    "category": "December",
+    "group": "Dailys 2026"
   }
 ]
