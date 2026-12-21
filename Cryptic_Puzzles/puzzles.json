@@ -14268,6 +14268,226 @@
     }
   },
   {
+    "clue": "Review source of unusual pee after banning Japanese wrestling finalist (3, 2)",
+    "answer": "SUM UP",
+    "fodder": [
+      "unusual",
+      "pee",
+      "Japanese wrestling"
+    ],
+    "indicator": [
+      "source of",
+      "after",
+      "banning",
+      "finalist"
+    ],
+    "definition": [
+      "Review"
+    ],
+    "explanation": "(japanese wrestling) SUMo + Unusual + P (pee)",
+    "name": ">1 Who pissed?",
+    "category": "January 16",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|16|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Lover of unlocking puzzles who’d said minis lack edginess (7)",
+    "answer": "HOUDINI",
+    "fodder": [
+      "who’d",
+      "minis"
+    ],
+    "indicator": [
+      "said",
+      "lack edginess"
+    ],
+    "definition": [
+      "Lover of unlocking puzzles"
+    ],
+    "explanation": "(who'd≈) HOUD + mINIs",
+    "name": ">2 Could be me but isn't",
+    "category": "January 16",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|16|2026-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Run iOS update with HDMI’s port feed (7)",
+    "answer": "NOURISH",
+    "fodder": [
+      "Run iOS",
+      "HDMI"
+    ],
+    "indicator": [
+      "update",
+      "port"
+    ],
+    "definition": [
+      "feed"
+    ],
+    "explanation": "(anagram of run ios) NOURIS + Hdmi",
+    "name": ">3 Uncommon iPhone practice",
+    "category": "January 16",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|16|2026-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "In deep water, giant faceplanted twice in bean crop (5)",
+    "answer": "SOGGY",
+    "fodder": [
+      "giant",
+      "bean crop"
+    ],
+    "indicator": [
+      "faceplanted",
+      "twice",
+      "in"
+    ],
+    "definition": [
+      "In deep water"
+    ],
+    "explanation": "(bean crop) SO__Y <- GG (Giant twice)",
+    "name": ">4 Kraken draw my life",
+    "category": "January 16",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|16|2026-mini",
+      "main": true,
+      "r": 6,
+      "c": 2,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Fractured hips and new x-ray for catty old icon (6)",
+    "answer": "SPHINX",
+    "fodder": [
+      "hips",
+      "new",
+      "x-ray"
+    ],
+    "indicator": [
+      "Fractured",
+      "and"
+    ],
+    "definition": [
+      "catty old icon"
+    ],
+    "explanation": "(anagram of hips) SPHI + (new) N X (x-ray in phonetics)",
+    "name": "v1 No more concerts for the celebrity",
+    "category": "January 16",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|16|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Sacks headmaster that interrupted three of you, chattering during 1-Across (7)",
+    "answer": "MUUMUUS",
+    "fodder": [
+      "master",
+      "you",
+      "1-Ac"
+    ],
+    "indicator": [
+      "head",
+      "interrupted",
+      "three of",
+      "chattering",
+      "during",
+      "ross"
+    ],
+    "definition": [
+      "Sacks"
+    ],
+    "explanation": "Can't really reveal much because the answer to >1 is involved, but it's part of it reversed (when you get there you'll see it), + 3 U (≈you) + Master",
+    "name": "v2 Complex ah clue",
+    "category": "January 16",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|16|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Combination dial’s inner tumblers jammed in lead-free spring (7)",
+    "answer": "PAIRING",
+    "fodder": [
+      "dial",
+      "spring"
+    ],
+    "indicator": [
+      "inner",
+      "tumblers",
+      "jammed in",
+      "lead-free"
+    ],
+    "definition": [
+      "Combination"
+    ],
+    "explanation": "sP__RING <- lAId (reversed dial)",
+    "name": "v3 Spring quasi break",
+    "category": "January 16",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|16|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Very much on to sneaking out of “O Holy Night” performance (6)",
+    "answer": "HIGHLY",
+    "fodder": [
+      "on to",
+      "O Holy Night"
+    ],
+    "indicator": [
+      "sneaking out of",
+      "performance"
+    ],
+    "definition": [
+      "Very much"
+    ],
+    "explanation": "anagram of o HoLY nIGHt",
+    "name": "v4 O ruined night",
+    "category": "January 16",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|16|2026-mini",
+      "main": true,
+      "r": 1,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
