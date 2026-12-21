@@ -625,6 +625,7 @@
 
     var ALBUMS = [];          /* nombres de carpeta válidos */
     var albumCache = {};      /* nombre → { songs: [...], osts: [...] } */
+    var albumBases = {};      /* nombre → URL base para rutas relativas (solo álbumes remotos) */
 
     /* ── state ── */
     var state = {
@@ -663,7 +664,7 @@
     function resolvePath(album, p) {
       if (!p) return p;
       if (/^([a-z][a-z0-9+.-]*:|\/\/|\/)/i.test(p)) return p;   /* absoluta */
-      return encodeURIComponent(album) + '/' + p;
+      return (albumBases[album] || (encodeURIComponent(album) + '/')) + p;
     }
 
     /* ── agrupar canciones.json por OST, separando main y remix ── */
@@ -1233,6 +1234,64 @@
       var activeSong = navContent.querySelector('.nav-song-btn.song-active');
       if (activeSong) activeSong.scrollIntoView({ block: 'nearest' });
     }
+
+    /* ── álbum secreto (atajo) ──
+       Escribiendo la palabra secreta estando en el OST «OST de Otros» se
+       desbloquea un álbum extra que no aparece en el selector hasta entonces. */
+    (function () {
+      var SECRET_ALBUM = 'Secreto';
+      var TRIGGER_OST  = 'OST de Otros';
+      var BASE  = 'https://raw.githubusercontent.com/miguelgomez75/biblioteca-de-proyectos-casuales/Cambios-en-Timedle/Spotify_Type_Shi/';
+      var WORDS = '8b73cec5836f211235bbb2947ced56edb55dfd7bd3f8623c0badd8e4249f83ae';
+
+      var buf = '';
+      var busy = false;
+
+      function sha256(str) {
+        var enc = new TextEncoder().encode(str);
+        return crypto.subtle.digest('SHA-256', enc).then(function (hash) {
+          return Array.from(new Uint8Array(hash))
+            .map(function (b) { return b.toString(16).padStart(2, '0'); })
+            .join('');
+        });
+      }
+
+      function inTargetOst() {
+        return state.album !== SECRET_ALBUM && DATA.ostNames[state.ostIndex] === TRIGGER_OST;
+      }
+
+      function unlock() {
+        if (busy) return;
+        busy = true;
+        Promise.all([
+          fetch(BASE + 'canciones.json').then(function (r) { return r.json(); }),
+          fetch(BASE + 'osts.json').then(function (r) { return r.json(); })
+        ]).then(function (results) {
+          albumCache[SECRET_ALBUM] = {
+            songs: Array.isArray(results[0]) ? results[0] : [],
+            osts:  Array.isArray(results[1]) ? results[1] : []
+          };
+          albumBases[SECRET_ALBUM] = BASE;
+          if (ALBUMS.indexOf(SECRET_ALBUM) < 0) ALBUMS.push(SECRET_ALBUM);
+          buildAlbumSelect();
+          loadAlbum(SECRET_ALBUM);
+          showToast('🎵Enjoy🎶');
+        }).catch(function () {
+          showToast('Error cargando datos');
+        }).then(function () { busy = false; });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'SELECT') return;
+        if (!inTargetOst()) { buf = ''; return; }
+        if (e.key.length !== 1) { buf = ''; return; }
+        buf += e.key.toLowerCase();
+        if (buf.length > 32) buf = buf.slice(-32);
+        sha256(buf).then(function (hash) {
+          if (hash === WORDS) unlock();
+        });
+      });
+    })();
   </script>
 </body>
 </html>
