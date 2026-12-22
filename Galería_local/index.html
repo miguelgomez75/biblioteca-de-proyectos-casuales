@@ -454,6 +454,8 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
     <button class="top-btn" id="btn-load" title="Aplicar un galeria.json guardado aparte">📂 Cargar cambios</button>
     <button class="top-btn" id="btn-batch" title="Renombrar varios archivos con un patrón">🔢 Renombrar en lote</button>
     <button class="top-btn" id="btn-zip" title="Descargar la carpeta completa con los cambios aplicados">📦 ZIP completo</button>
+    <button class="top-btn" id="btn-remove-marked" title="Quitar las marcadas de la galería (no se borran del disco)">🗑 Quitar marcadas</button>
+    <button class="top-btn" id="btn-trash" title="Archivos quitados: ver y restaurar">♻ Papelera (0)</button>
     <button class="top-btn" id="btn-zip-marked" title="Descargar un ZIP solo con las marcadas">📦 ZIP marcadas</button>
   </div>
 
@@ -518,6 +520,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
       <option value="3">3 s</option><option value="5" selected>5 s</option><option value="10">10 s</option><option value="30">30 s</option>
     </select>
     <button class="nav-btn" id="btn-full" title="Pantalla completa (F)">⛶</button>
+    <button class="nav-btn" id="btn-remove" title="Quitar este archivo de la galería (Supr). Ctrl+Z deshace">🗑 Quitar</button>
     <button class="nav-btn" id="btn-rename" title="Renombrar archivo (R)">✎ Renombrar</button>
     <button class="nav-btn" id="btn-download" title="Descargar este archivo (D)">⬇ Descargar</button>
   </div>
@@ -526,6 +529,18 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
 
 <div class="toast hidden" id="toast"></div>
 <div class="drop-overlay hidden" id="drop-overlay">Suelta aquí la carpeta</div>
+
+<dialog id="trash">
+  <form method="dialog">
+    <b>Papelera de la galería</b>
+    <span>Estos archivos no aparecen en la galería ni en el ZIP. Siguen intactos en tu carpeta.</span>
+    <div id="trash-list" style="max-height:50vh;overflow:auto;display:flex;flex-direction:column;gap:6px"></div>
+    <div class="row">
+      <button type="button" class="nav-btn" id="trash-all">Restaurar todos</button>
+      <button type="button" class="nav-btn on" id="trash-close">Cerrar</button>
+    </div>
+  </form>
+</dialog>
 
 <dialog id="batch">
   <form method="dialog">
@@ -568,7 +583,7 @@ var COLORS = [['red', 'Rojo', '#e5534b'], ['yellow', 'Amarillo', '#e8c530'], ['g
 var TEXT_LIMIT = 500000;
 
 /* ══ STATE ══
-   gallery: { folder, title, items, extras, orphans, dirHandle, page, only, dirty }
+   gallery: { folder, title, items, trash, undo, extras, orphans, dirHandle, page, only, dirty }
    item:    { file, path (nombre en disco), name (nombre actual), type, marked, url } */
 var galleries = [];
 var active = -1;
@@ -670,8 +685,7 @@ function buildMeta(g, applied) {
   /* applied = true: los archivos ya salen renombrados (ZIP) */
   var files = {}, renamed = false;
   if (!applied) Object.assign(files, g.orphans);
-  g.items.forEach(function (it) {
-    if (it.name !== baseName(it.path)) renamed = true;
+  function entryOf(it) {
     var e = {};
     if (it.marked) e.marked = true;
     if (it.rating) e.rating = it.rating;
@@ -679,7 +693,18 @@ function buildMeta(g, applied) {
     if (parseTags(it.tags).length) e.tags = parseTags(it.tags);
     if (it.note) e.note = it.note;
     if (!applied && it.name !== baseName(it.path)) e.rename = it.name;
+    return e;
+  }
+  g.items.forEach(function (it) {
+    if (it.name !== baseName(it.path)) renamed = true;
+    var e = entryOf(it);
     if (Object.keys(e).length) files[applied ? fullName(it) : it.path] = e;
+  });
+  /* los quitados solo se anotan en el guardado normal; el ZIP ya no los lleva */
+  if (!applied) (g.trash || []).forEach(function (it) {
+    var e = entryOf(it);
+    e.removed = true;
+    files[it.path] = e;
   });
   var meta = { app: 'galeria-local', version: 2, title: g.title, files: files };
   var cur = g.items[g.page];
@@ -704,6 +729,7 @@ function applyMeta(g, meta) {
     it.tags = e && Array.isArray(e.tags) ? e.tags.join(', ') : '';
     it.note = e && typeof e.note === 'string' ? e.note : '';
     it.name = e && typeof e.rename === 'string' && validName(e.rename) ? e.rename : baseName(it.path);
+    it._rm = !!(e && e.removed);
     delete g.orphans[it.path];
   });
   g.items.sort(compareNames);
@@ -716,6 +742,10 @@ function applyMeta(g, meta) {
       return x === y ? 0 : x - y;
     });
   }
+  g.items.forEach(function (it, i) { it._idx = i; });
+  g.trash = g.items.filter(function (it) { return it._rm; });
+  g.items = g.items.filter(function (it) { return !it._rm; });
+  g.undo = null;
   g.page = Math.max(0, g.items.findIndex(function (it) { return it.path === meta.last; }));
 }
 
@@ -740,7 +770,7 @@ async function addGallery(folder, entries, dirHandle) {
       !confirm('"' + folder + '" tiene cambios sin guardar. ¿Volver a cargarla y perderlos?')) return;
 
   var g = { folder: folder, title: folder, items: items, extras: extras, orphans: {},
-            dirHandle: dirHandle || null, page: 0, filter: emptyFilter(), dirty: false, hasOrder: false };
+            dirHandle: dirHandle || null, trash: [], undo: null, page: 0, filter: emptyFilter(), dirty: false, hasOrder: false };
 
   if (metaFile) {
     try { applyMeta(g, JSON.parse(await metaFile.text())); toast('Cambios recuperados de ' + META_FILE); }
@@ -788,7 +818,7 @@ $('file-input').addEventListener('change', async function () {
 });
 
 function freeURLs(g) {
-  g.items.forEach(function (it) { if (it.url) URL.revokeObjectURL(it.url); it.url = null; });
+  g.items.concat(g.trash).forEach(function (it) { if (it.url) URL.revokeObjectURL(it.url); it.url = null; });
 }
 
 /* ══ NAVIGATION ══ */
@@ -859,7 +889,7 @@ function renderPage() {
   var type = it && it.type;
   var g = gal();
   show($('viewer-state'), !it);
-  $('viewer-state').querySelector('b').textContent = g ? 'Ningún archivo coincide con los filtros' : 'Ninguna galería cargada';
+  $('viewer-state').querySelector('b').textContent = !g ? 'Ninguna galería cargada' : g.items.length ? 'Ningún archivo coincide con los filtros' : 'La galería está vacía (mira la papelera)';
   $('viewer-state').querySelector('span').classList.toggle('hidden', !!g);
   show(img, type === 'image');
   show(video, type === 'video');
@@ -916,9 +946,9 @@ function preload() {
 
 function renderBars() {
   var g = gal(), it = current();
-  ['btn-title', 'btn-save', 'btn-load', 'btn-zip', 'btn-batch', 'btn-panel', 'btn-grid', 'btn-info', 'btn-play', 'btn-full']
+  ['btn-trash', 'btn-title', 'btn-save', 'btn-load', 'btn-zip', 'btn-batch', 'btn-panel', 'btn-grid', 'btn-info', 'btn-play', 'btn-full']
     .forEach(function (id) { $(id).disabled = !g; });
-  ['btn-mark', 'btn-rename', 'btn-download'].forEach(function (id) { $(id).disabled = !it; });
+  ['btn-mark', 'btn-rename', 'btn-download', 'btn-remove'].forEach(function (id) { $(id).disabled = !it; });
 
   var list = g ? visibleIndexes(g) : [];
   var noPrev = !g || !list.some(function (i) { return i < g.page; });
@@ -931,6 +961,8 @@ function renderBars() {
   show($('filter-bar'), !!g);
   var count = g ? g.items.filter(function (x) { return x.marked; }).length : 0;
   $('btn-zip-marked').disabled = !count;
+  $('btn-remove-marked').disabled = !count;
+  $('btn-trash').textContent = '♻ Papelera (' + (g ? g.trash.length : 0) + ')';
   $('btn-panel').textContent = '▤ Marcadas (' + count + ')';
   $('btn-panel').classList.toggle('on', showPanel);
   $('btn-grid').classList.toggle('on', showGrid);
@@ -1248,6 +1280,88 @@ function setFilter(key, value) {
   renderAll();
 }
 
+/* ══ QUITAR / PAPELERA ══ (no se toca nada en el disco) */
+function removeItems(list) {
+  var g = gal(); if (!g || !list.length) return;
+  stopPlay();
+  var oldPage = g.page, cur = g.items[g.page];
+  g.undo = list.map(function (it) { return { it: it, marked: it.marked }; });
+  list.forEach(function (it) {
+    it._idx = g.items.indexOf(it);
+    it.marked = false;
+    g.items.splice(it._idx, 1);
+    g.trash.push(it);
+  });
+  var k = g.items.indexOf(cur);
+  if (k === -1) {
+    var before = list.filter(function (it) { return it._idx < oldPage; }).length;
+    k = oldPage - before;
+  }
+  g.page = Math.max(0, Math.min(k, g.items.length - 1));
+  changed();
+  toast(list.length + ' quitado(s). Ctrl+Z para deshacer; están en la papelera.');
+}
+function removeCurrent() { var it = current(); if (it) removeItems([it]); }
+function removeMarked() {
+  var g = gal(); if (!g) return;
+  var list = g.items.filter(function (it) { return it.marked; });
+  if (!list.length) return;
+  if (!confirm('¿Quitar ' + list.length + ' archivo(s) marcado(s) de la galería?\nNo se borran del disco y se pueden restaurar desde la papelera.')) return;
+  removeItems(list);
+}
+function restoreItems(list, marks) {
+  var g = gal(), cur = g.items[g.page], failed = 0;
+  list.slice().sort(function (a, b) {
+    return (a._idx === undefined ? Infinity : a._idx) - (b._idx === undefined ? Infinity : b._idx);
+  }).forEach(function (it) {
+    var pos = it._idx !== undefined ? Math.min(it._idx, g.items.length)
+      : g.items.findIndex(function (x) { return compareNames(it, x) < 0; });
+    if (pos === -1) pos = g.items.length;
+    g.trash.splice(g.trash.indexOf(it), 1);
+    g.items.splice(pos, 0, it);
+    if (collides(g, new Map())) {
+      it.name = baseName(it.path);
+      if (collides(g, new Map())) {   /* nombre ocupado por otro archivo: vuelve a la papelera */
+        g.items.splice(pos, 1); g.trash.push(it); failed++;
+        return;
+      }
+    }
+    if (marks && marks.has(it)) it.marked = marks.get(it);
+  });
+  if (cur) g.page = Math.max(0, g.items.indexOf(cur));
+  if (failed) alert(failed + ' archivo(s) no se pueden restaurar porque su nombre choca con otro.');
+}
+function undoRemove() {
+  var g = gal(); if (!g || !g.undo) return false;
+  var marks = new Map(g.undo.map(function (u) { return [u.it, u.marked]; }));
+  var list = g.undo.map(function (u) { return u.it; }).filter(function (it) { return g.trash.indexOf(it) !== -1; });
+  g.undo = null;
+  if (!list.length) return false;
+  restoreItems(list, marks);
+  changed();
+  toast('Restaurado(s) ' + list.length + ' archivo(s).');
+  return true;
+}
+function trashOpen() {
+  var g = gal(); if (!g) return;
+  stopPlay();
+  trashRender();
+  $('trash').showModal();
+}
+function trashRender() {
+  var g = gal(), box = $('trash-list');
+  box.innerHTML = '';
+  if (!g.trash.length) box.textContent = 'La papelera está vacía.';
+  g.trash.forEach(function (it) {
+    var row = el('div', { className: 'row' }, box);
+    row.style.justifyContent = 'space-between';
+    el('span', { textContent: (it.name !== baseName(it.path) ? it.name + ' (' + baseName(it.path) + ')' : it.name) }, row);
+    var b = el('button', { type: 'button', className: 'nav-btn', textContent: 'Restaurar' }, row);
+    b.addEventListener('click', function () { restoreItems([it]); changed(); trashRender(); });
+  });
+  $('trash-all').disabled = !g.trash.length;
+}
+
 function validName(n) {
   return !!n && !/[\\/:*?"<>|\x00-\x1f]/.test(n) && n !== '.' && n !== '..' &&
          n.toLowerCase() !== META_FILE;
@@ -1429,7 +1543,7 @@ async function downloadZip(onlyMarked) {
   var items = onlyMarked ? g.items.filter(function (it) { return it.marked; }) : g.items;
   if (!items.length) return;
   var subset = onlyMarked
-    ? { title: g.title, items: items, orphans: {}, page: 0, hasOrder: g.hasOrder } : g;
+    ? { title: g.title, items: items, orphans: {}, trash: [], page: 0, hasOrder: g.hasOrder } : g;
   var meta = JSON.stringify(buildMeta(subset, true), null, 2);
   var entries = items.map(function (it) { return { name: safe + '/' + fullName(it), blob: it.file }; })
     .concat(onlyMarked ? [] : g.extras.map(function (x) { return { name: safe + '/' + x.path, blob: x.file }; }))
@@ -1475,6 +1589,11 @@ on('btn-play', togglePlay);
 on('btn-full', toggleFull);
 on('btn-exit', toggleFull);
 on('btn-rename', renameFile);
+on('btn-remove', removeCurrent);
+on('btn-remove-marked', removeMarked);
+on('btn-trash', trashOpen);
+on('trash-close', function () { $('trash').close(); });
+on('trash-all', function () { var g = gal(); restoreItems(g.trash.slice()); changed(); trashRender(); });
 on('btn-download', download);
 on('btn-title', renameGallery);
 on('btn-save', saveMeta);
@@ -1505,7 +1624,9 @@ pageSelect.addEventListener('change', function () { goPage(parseInt(pageSelect.v
 
 document.addEventListener('keydown', function (e) {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); saveMeta(); return; }
-  if (e.ctrlKey || e.metaKey || e.altKey || $('batch').open) return;
+  if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z' && !e.shiftKey && !/^(INPUT|TEXTAREA)$/.test(e.target.tagName) &&
+      !$('batch').open && !$('trash').open) { if (undoRemove()) e.preventDefault(); return; }
+  if (e.ctrlKey || e.metaKey || e.altKey || $('batch').open || $('trash').open) return;
   if (e.key === 'Escape') {
     if (/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) { e.target.blur(); return; }
     if (showGrid) toggleGrid();
@@ -1536,6 +1657,7 @@ document.addEventListener('keydown', function (e) {
   else if (key === 'f') toggleFull();
   else if (key === 'r') { e.preventDefault(); renameFile(); }
   else if (key === 'd') download();
+  else if (key === 'delete') removeCurrent();
   else if ((key === '+' || key === '-') && zoomable()) zoomAt(key === '+' ? 1.25 : 0.8);
 });
 
