@@ -14696,6 +14696,214 @@
     }
   },
   {
+    "clue": "Newbie kept UX job vacated by part-time record keeper (7)",
+    "answer": "JUKEBOX",
+    "fodder": [
+      "kept UX job",
+      "part-time"
+    ],
+    "indicator": [
+      "Newbie",
+      "vacated by"
+    ],
+    "definition": [
+      "record keeper"
+    ],
+    "explanation": "anagram of KEpt UX JOB",
+    "name": ">1 UX rejob",
+    "category": "January 30",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|30|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Heavy winter coat removed. Nervous at first. Uncoordinated. Sexy. (7)",
+    "answer": "INTENSE",
+    "fodder": [
+      "winter",
+      "Nervous",
+      "Sexy"
+    ],
+    "indicator": [
+      "coat removed",
+      "at first",
+      "Uncoordinated"
+    ],
+    "definition": [
+      "Heavy"
+    ],
+    "explanation": "wINTEr + Nervous + SExy (no axis (xy))",
+    "name": ">2 Lustily look",
+    "category": "January 30",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|30|2026-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Big yeti shaved by cryptozoologist, finally makes sense! (1, 3, 2)",
+    "answer": "I GET IT",
+    "fodder": [
+      "Big yeti",
+      "by",
+      "cryptozoologist"
+    ],
+    "indicator": [
+      "shaved",
+      "finally"
+    ],
+    "definition": [
+      "makes sense"
+    ],
+    "explanation": "bIG yETI + cryptozoologisT",
+    "name": ">3 Cryptid keeping!",
+    "category": "January 30",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|30|2026-mini",
+      "main": true,
+      "r": 4,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Hold sibling’s two feet, twisted around & stuck to their face (6)",
+    "answer": "RESIST",
+    "fodder": [
+      "sibling"
+    ],
+    "indicator": [
+      "two feet, twisted around & stuck to their face"
+    ],
+    "definition": [
+      "Hold"
+    ],
+    "explanation": "(sibling) SISTER -> SIST|ER -> RE|SIST",
+    "name": ">4 Shitty clue",
+    "category": "January 30",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|30|2026-mini",
+      "main": true,
+      "r": 6,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "With more “pulp romance” e-books in circulation, iPad use justifiably starts rising (7)",
+    "answer": "JUICIER",
+    "fodder": [
+      "romance” e-books in circulation, iPad use justifiably"
+    ],
+    "indicator": [
+      "starts",
+      "rising"
+    ],
+    "definition": [
+      "With more “pulp"
+    ],
+    "explanation": "Romance” E-books In Circulation, Ipad Use Justifiably (reversed starts)",
+    "name": "v1 How about getting the PHYSICAL book? You snobs!",
+    "category": "January 30",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|30|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Nasty stink shrouds the emptied litter (7)",
+    "answer": "KITTENS",
+    "fodder": [
+      "stink",
+      "the"
+    ],
+    "indicator": [
+      "Nasty",
+      "shrouds",
+      "emptied"
+    ],
+    "definition": [
+      "litter"
+    ],
+    "explanation": "(anagram of stink) KIT__NS <- ThE",
+    "name": "v2 Trash the Rubbish",
+    "category": "January 30",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|30|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Double-decker ferrying nine excited garden visitors (7)",
+    "answer": "BUNNIES",
+    "fodder": [
+      "Double-decker",
+      "nine"
+    ],
+    "indicator": [
+      "ferrying",
+      "excited"
+    ],
+    "definition": [
+      "garden visitors"
+    ],
+    "explanation": "(double-decker) BU____S <- NNIE (anagram of nine)",
+    "name": "v3 Botanical visit",
+    "category": "January 30",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|30|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Professor’s super group fluffed an exam, missing top marks? (1, 3)",
+    "answer": "X MEN",
+    "fodder": [
+      "an exam"
+    ],
+    "indicator": [
+      "fluffed",
+      "missing top marks"
+    ],
+    "definition": [
+      "Professor’s super group"
+    ],
+    "explanation": "anagram of aN EXaM",
+    "name": "v4 Peculiar class",
+    "category": "January 30",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|30|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
