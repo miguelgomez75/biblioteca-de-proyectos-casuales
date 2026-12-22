@@ -14488,6 +14488,214 @@
     }
   },
   {
+    "clue": "This calls for me to leave, urinate, and give it a shake! (6)",
+    "answer": "NATURE",
+    "fodder": [
+      "me",
+      "urinate"
+    ],
+    "indicator": [
+      "to leave",
+      "and give it a shake"
+    ],
+    "definition": [
+      "This calls"
+    ],
+    "explanation": "anagram of URiNATE",
+    "name": ">1 TMI, that's too graphic, no one needed to know that",
+    "category": "January 23",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|23|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Calmly walk back to face cyberbullies (6)",
+    "answer": "STROLL",
+    "fodder": [
+      "cyberbullies"
+    ],
+    "indicator": [
+      "back to face"
+    ],
+    "definition": [
+      "Calmly walk"
+    ],
+    "explanation": "(cyberbullies) TROLLS (move the s to the first position)",
+    "name": ">2 Don't mind them",
+    "category": "January 23",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|23|2026-mini",
+      "main": true,
+      "r": 2,
+      "c": 0,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Prime Minister’s British place (6)",
+    "answer": "INSERT",
+    "fodder": [
+      "Minister’s British"
+    ],
+    "indicator": [
+      "Prime"
+    ],
+    "definition": [
+      "place"
+    ],
+    "explanation": "mINiStEr's bRiTish -> INSERT (take the prime positions)",
+    "name": ">3 Royal house",
+    "category": "January 23",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|23|2026-mini",
+      "main": true,
+      "r": 4,
+      "c": 1,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "Observer echo echoing around lowest part of canyon (3)",
+    "answer": "EYE",
+    "fodder": [
+      "echo",
+      "canyon"
+    ],
+    "indicator": [
+      "echoing",
+      "around",
+      "lowest part of"
+    ],
+    "definition": [
+      "Observer"
+    ],
+    "explanation": "(echo echoing) E_E <- canYon (the letter that goes further down)",
+    "name": ">4 Grand lower canyon",
+    "category": "January 23",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|23|2026-mini",
+      "main": true,
+      "r": 6,
+      "c": 4,
+      "dir": "across"
+    }
+  },
+  {
+    "clue": "“Time to quit!” notes out-of-shape runner in the cold? (4)",
+    "answer": "NOSE",
+    "fodder": [
+      "Time",
+      "notes"
+    ],
+    "indicator": [
+      "to quit",
+      "out-of-shape"
+    ],
+    "definition": [
+      "runner in the cold"
+    ],
+    "explanation": "anagram of NOtES",
+    "name": "v1 Antarctic worker views a... yeti?",
+    "category": "January 23",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|23|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 0,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "John Travolta’s “Face/Off” hero catches villain at the end (6)",
+    "answer": "THRONE",
+    "fodder": [
+      "Travolta",
+      "hero",
+      "villain"
+    ],
+    "indicator": [
+      "Face",
+      "Off",
+      "catches",
+      "at the end"
+    ],
+    "definition": [
+      "John"
+    ],
+    "explanation": "Travolta + (anagram of hero) HRO_E <- villaiN",
+    "name": "v2 Action Travolta",
+    "category": "January 23",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|23|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 2,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "Help from the First Lady after exposing Area 51 (7)",
+    "answer": "RELIEVE",
+    "fodder": [
+      "First Lady",
+      "Area",
+      "51"
+    ],
+    "indicator": [
+      "after",
+      "exposing"
+    ],
+    "definition": [
+      "Help"
+    ],
+    "explanation": "aREa + (51) LI + EVE (first lady)",
+    "name": "v3 Reinforcements, get the intruder",
+    "category": "January 23",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|23|2026-mini",
+      "main": true,
+      "r": 0,
+      "c": 4,
+      "dir": "down"
+    }
+  },
+  {
+    "clue": "One holds a ball with exquisite wine assortment - bottoms up! (3)",
+    "answer": "TEE",
+    "fodder": [
+      "exquisite wine assortment"
+    ],
+    "indicator": [
+      "bottoms",
+      "up"
+    ],
+    "definition": [
+      "One holds a ball"
+    ],
+    "explanation": "equisitE winE assortmenT (last letters reversed)",
+    "name": "v4 A winery passion",
+    "category": "January 23",
+    "group": "Minis 2026",
+    "grid": {
+      "id": "jan|23|2026-mini",
+      "main": true,
+      "r": 4,
+      "c": 6,
+      "dir": "down"
+    }
+  },
+  {
     "clue": "Be quiet — anagram of listen (6)",
     "answer": "SILENT",
     "fodder": [
