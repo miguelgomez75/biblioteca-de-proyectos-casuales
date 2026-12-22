@@ -761,6 +761,9 @@ function buildQuestion(cur, n) {
     q.nKo = opts.filter(o => o.correct === false).length;
     q.nUnk = opts.filter(o => o.correct === null).length;
     q.nMissing = slots.filter(o => o.missing).length;
+    q.okList = opts.map((o, i) => ({ o, label: isTF ? 'Opción ' + (i + 1) : letterOf(o.value) }))
+      .filter(x => x.o.correct === true).map(x => ({ label: x.label, title: x.o.title }));
+    if (isVFComb) q.vfList = slots.map((o, i) => ({ n: i + 1, v: o.missing ? '' : o.fbText })).filter(x => x.v);
     if (isVFComb && !q.errors.length) {
       q.warns.push('Cada opción lleva VRAI/FAUX (verdadero o falso por frase): tratada como combinatoria.');
       q.fields = [{ label: 'Enunciado', text: stem }];
@@ -829,7 +832,30 @@ function buildQuestion(cur, n) {
     q.fields = [{ label: 'Enunciado', text: stem }];
   }
   if (q.errors.length) q.fields = [];
+  else q.fields.unshift({ label: 'Comenzar', text: 'comenzar', start: true });   // campo previo: absorbe la 1.ª pulsación de «Copiar siguiente» (automatización)
   return q;
+}
+
+// Aviso informativo bajo la cabecera: cuál es la correcta (y el reparto de % si hay varias)
+function correctNoteHtml(q) {
+  if (q.type === 'comb' && q.vfList && q.vfList.length) {
+    return '<div class="q-alert info"><b>Respuestas:</b> ' +
+      q.vfList.map(x => x.n + ' → <b>' + esc(x.v.replace(/[\s.:;!]+$/, '')) + '</b>').join(' · ') + '</div>';
+  }
+  if (q.type !== 'mc' && q.type !== 'tf') return '';
+  const short = t => { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length > 60 ? t.slice(0, 57) + '…' : t; };
+  const pc = n => (Math.round(10000 / n) / 100).toString().replace('.', ',') + ' %';
+  const ok = q.okList || [];
+  let h = ok.length
+    ? '<b>' + (ok.length > 1 ? 'Correctas' : 'Correcta') + ':</b> ' + ok.map(x => '<b>' + esc(x.label) + '</b> ' + esc(short(x.title))).join(' · ')
+    : '<b>⚠ Ninguna opción está marcada como correcta</b>';
+  if (q.type === 'mc' && q.nOk > 1) {
+    h += '<br>' + q.nOk + ' correctas · ' + q.nKo + ' incorrectas → cada correcta <b>+' + pc(q.nOk) + '</b>' +
+      (q.nKo ? ' · cada incorrecta <b>−' + pc(q.nKo) + '</b>' : '');
+  }
+  if (q.nUnk) h += '<br>⚠ ' + q.nUnk + ' opción(es) sin marca de correcta/incorrecta';
+  if (q.nMissing) h += '<br>⚠ faltan ' + q.nMissing + ' opción(es) en el documento: el recuento puede estar incompleto';
+  return '<div class="q-alert info">' + h + '</div>';
 }
 
 async function parseDocxQuestions(buf) {
@@ -1196,7 +1222,7 @@ function updateFieldsPanel() {
   const key = cat.id + ':' + idx;
   const done = copiedFields[key] || (copiedFields[key] = new Set());
 
-  let h = '<div class="q-head"><span>Pregunta <b>#' + q.n + '</b> · ' + esc(t.label) + (q.fields.length ? ' · ' + q.fields.length + ' campos' + (q.fields.some(f => f.missing) ? ' (' + q.fields.filter(f => f.missing).length + ' faltan)' : '') : '') + '</span>';
+  let h = '<div class="q-head"><span>Pregunta <b>#' + q.n + '</b> · ' + esc(t.label) + (q.fields.length ? ' · ' + (q.fields.length - 1) + ' campos' + (q.fields.some(f => f.missing) ? ' (' + q.fields.filter(f => f.missing).length + ' faltan)' : '') : '') + '</span>';
   const isLast = idx + 1 >= cat.count;
   const isFirst = idx === 0;
   const gotoBtn = id => '<button class="btn sm" id="' + id + 'p"' + (isFirst ? ' disabled title="Es la primera pregunta del formulario"' : '') + '>‹ Anterior</button>' +
@@ -1206,13 +1232,7 @@ function updateFieldsPanel() {
   (parsed.blocks || []).filter(b => b.before === q.n).forEach(b => { h += '<div class="q-alert info">Aquí empieza ' + (b.chapter ? 'un apartado' : 'un bloque') + ' (solo informativo): ' + esc(b.text) + '</div>'; });
   if (parsed.selfEval) h += '<div class="q-alert info">Puntuación (solo informativo): 0 · autoevaluación (test/tarea)</div>';
   else if (q.points) h += '<div class="q-alert info">Puntuación (solo informativo): ' + esc(q.points) + '</div>';
-  if (q.type === 'mc' && q.nOk > 1) {
-    const pc = n => (Math.round(10000 / n) / 100).toString().replace('.', ',') + ' %';
-    h += '<div class="q-alert info"><b>Varias correctas:</b> ' + q.nOk + ' correctas · ' + q.nKo + ' incorrectas' +
-      ' → cada correcta <b>+' + pc(q.nOk) + '</b>' + (q.nKo ? ' · cada incorrecta <b>−' + pc(q.nKo) + '</b>' : '') +
-      (q.nUnk ? ' · ⚠ ' + q.nUnk + ' sin marca CORRETA/INCORRETA' : '') +
-      (q.nMissing ? ' · ⚠ faltan ' + q.nMissing + ' opción(es) en el documento: el recuento puede estar incompleto' : '') + '</div>';
-  }
+  h += correctNoteHtml(q);
   q.errors.forEach(e => { h += '<div class="q-alert bad">⚠ No se puede tratar en el index: ' + esc(e) + '</div>'; });
   q.warns.forEach(w => { h += '<div class="q-alert warn">' + esc(w) + '</div>'; });
   if (q.fields.length) {
