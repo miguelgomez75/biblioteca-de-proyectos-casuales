@@ -33211,4 +33211,24 @@
     "category": "December",
     "group": "Dailys 2026"
   }
+  {
+    "clue": "Homie on the west side texted you “What’s up, dog?” (5)",
+    "answer": "HUSKY",
+    "fodder": [
+      "Homie",
+      "you",
+      "What’s up"
+    ],
+    "indicator": [
+      "on the west side",
+      "texted"
+    ],
+    "definition": [
+      "dog"
+    ],
+    "explanation": "Homie + U (≈you) + SKY (what's up)",
+    "name": "22-My bro",
+    "category": "December",
+    "group": "Dailys 2026"
+  }
 ]
