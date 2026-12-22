@@ -436,6 +436,11 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
   .bottom-bar .spacer { display: none; }
 }
 
+dialog .keys { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; max-height: 60vh; overflow: auto; }
+dialog .keys dt { font-family: var(--font-mono); font-size: 12px; color: var(--accent); }
+dialog .keys dd { color: var(--text-2); }
+dialog:has(.keys) { width: min(460px, 92vw); }
+
 /* ══ UTIL ══ */
 .hidden { display: none !important; }
 </style>
@@ -449,6 +454,7 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
     <div class="logo">galería<span>::</span>local</div>
     <button class="add-btn" id="add-btn" title="Añadir galería (carpeta)">＋</button>
     <div class="tabs-wrap" id="tabs-wrap"></div>
+    <button class="top-btn" id="btn-help" title="Atajos de teclado (?)">⌨ Atajos</button>
     <button class="top-btn" id="btn-title" title="Cambiar el título de la galería">✎ Título</button>
     <button class="top-btn" id="btn-save" title="Guardar galeria.json (marcas y nombres) · Ctrl+S">💾 Guardar cambios</button>
     <button class="top-btn" id="btn-load" title="Aplicar un galeria.json guardado aparte">📂 Cargar cambios</button>
@@ -529,6 +535,35 @@ dialog .row { display: flex; gap: 8px; justify-content: flex-end; }
 
 <div class="toast hidden" id="toast"></div>
 <div class="drop-overlay hidden" id="drop-overlay">Suelta aquí la carpeta</div>
+
+<dialog id="help">
+  <form method="dialog">
+    <b>Atajos y gestos</b>
+    <dl class="keys">
+      <dt>← → ↑ ↓</dt><dd>Anterior / siguiente</dd>
+      <dt>Inicio · Fin</dt><dd>Primero / último</dd>
+      <dt>M</dt><dd>Marcar / desmarcar</dd>
+      <dt>S</dt><dd>Ver solo las marcadas</dd>
+      <dt>P</dt><dd>Panel de marcadas</dd>
+      <dt>G</dt><dd>Cuadrícula de miniaturas</dd>
+      <dt>I</dt><dd>Info: estrellas, color, etiquetas, notas</dd>
+      <dt>0 – 5</dt><dd>Puntuar (0 la borra)</dd>
+      <dt>Supr</dt><dd>Quitar el archivo de la galería</dd>
+      <dt>Ctrl + Z</dt><dd>Deshacer el último quitado</dd>
+      <dt>R</dt><dd>Renombrar</dd>
+      <dt>D</dt><dd>Descargar el archivo</dd>
+      <dt>Ctrl + S</dt><dd>Guardar cambios (galeria.json)</dd>
+      <dt>Espacio</dt><dd>Iniciar / pausar presentación</dd>
+      <dt>F</dt><dd>Pantalla completa</dd>
+      <dt>+ · −</dt><dd>Zoom en imágenes</dd>
+      <dt>Rueda · doble clic</dt><dd>Zoom en imágenes (arrastra para mover)</dd>
+      <dt>Esc</dt><dd>Salir de cuadrícula, zoom o pantalla completa</dd>
+      <dt>?</dt><dd>Mostrar esta ayuda</dd>
+    </dl>
+    <span>En el móvil: pellizca para ampliar y desliza para cambiar de archivo.</span>
+    <div class="row"><button type="button" class="nav-btn on" id="help-close">Cerrar</button></div>
+  </form>
+</dialog>
 
 <dialog id="trash">
   <form method="dialog">
@@ -1590,6 +1625,8 @@ on('btn-full', toggleFull);
 on('btn-exit', toggleFull);
 on('btn-rename', renameFile);
 on('btn-remove', removeCurrent);
+on('btn-help', function () { $('help').showModal(); });
+on('help-close', function () { $('help').close(); });
 on('btn-remove-marked', removeMarked);
 on('btn-trash', trashOpen);
 on('trash-close', function () { $('trash').close(); });
@@ -1625,7 +1662,9 @@ pageSelect.addEventListener('change', function () { goPage(parseInt(pageSelect.v
 document.addEventListener('keydown', function (e) {
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 's') { e.preventDefault(); saveMeta(); return; }
   if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z' && !e.shiftKey && !/^(INPUT|TEXTAREA)$/.test(e.target.tagName) &&
-      !$('batch').open && !$('trash').open) { if (undoRemove()) e.preventDefault(); return; }
+      !$('batch').open && !$('trash').open && !$('help').open) { if (undoRemove()) e.preventDefault(); return; }
+  if ($('help').open) return;
+  if (e.key === '?' && !/^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) { e.preventDefault(); $('help').showModal(); return; }
   if (e.ctrlKey || e.metaKey || e.altKey || $('batch').open || $('trash').open) return;
   if (e.key === 'Escape') {
     if (/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) { e.target.blur(); return; }
