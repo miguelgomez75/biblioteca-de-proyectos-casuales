@@ -761,8 +761,8 @@ function buildQuestion(cur, n) {
     q.nKo = opts.filter(o => o.correct === false).length;
     q.nUnk = opts.filter(o => o.correct === null).length;
     q.nMissing = slots.filter(o => o.missing).length;
-    q.okList = opts.map((o, i) => ({ o, label: isTF ? 'Opción ' + (i + 1) : letterOf(o.value) }))
-      .filter(x => x.o.correct === true).map(x => ({ label: x.label, title: x.o.title }));
+    q.okList = opts.map(o => ({ o, label: isTF ? (RX_TRUE.test(o.title) ? 'Verdadero' : 'Falso') : letterOf(o.value) }))
+      .filter(x => x.o.correct === true).map(x => ({ label: x.label, title: isTF ? '' : x.o.title }));
     if (isVFComb) q.vfList = slots.map((o, i) => ({ n: i + 1, v: o.missing ? '' : o.fbText })).filter(x => x.v);
     if (isVFComb && !q.errors.length) {
       q.warns.push('Cada opción lleva VRAI/FAUX (verdadero o falso por frase): tratada como combinatoria.');
@@ -779,12 +779,12 @@ function buildQuestion(cur, n) {
     } else if (!q.errors.length) {
       const tag = o => o.correct === null ? null : o.correct ? 'correcta' : 'incorrecta';
       if (isTF) {
+        // solo enunciado y las dos retroalimentaciones, siempre en el orden verdadero → falso (aunque el documento las ponga al revés)
+        const [oT, oF] = RX_TRUE.test(A) ? [opts[0], opts[1]] : [opts[1], opts[0]];
         q.fields = [
           { label: 'Enunciado', text: stem },
-          { label: 'Opción 1', text: opts[0].title },
-          { label: 'Opción 2', text: opts[1].title },
-          { label: 'Retroalimentación 1', text: opts[0].fbText, tag: tag(opts[0]) },
-          { label: 'Retroalimentación 2', text: opts[1].fbText, tag: tag(opts[1]) }
+          { label: 'Retroalimentación si verdadero', text: oT.fbText, tag: tag(oT) },
+          { label: 'Retroalimentación si falso', text: oF.fbText, tag: tag(oF) }
         ];
       } else {
         q.fields = [{ label: 'Enunciado', text: stem }];
